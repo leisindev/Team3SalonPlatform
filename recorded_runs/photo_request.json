@@ -1,0 +1,65 @@
+{
+ "3eaa8fdfe032a915": {
+  "tag": "vision",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"usable\": true,\n  \"service\": \"color\",\n  \"hair_length\": \"long\",\n  \"texture\": \"wavy\",\n  \"color_work\": \"balayage\",\n  \"style_notes\": \"long wavy hair with warm balayage\",\n  \"confidence\": \"high\",\n  \"search_query\": \"long wavy balayage hair\",\n  \"fallback_message\": null\n}",
+  "usage": {
+   "prompt_tokens": 3331,
+   "completion_tokens": 83
+  }
+ },
+ "9f2d40dd8a1284b1": {
+  "tag": "vision",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"usable\": true,\n  \"service\": \"fade\",\n  \"hair_length\": \"short\",\n  \"texture\": \"straight\",\n  \"color_work\": \"none\",\n  \"style_notes\": \"clean fade with short sides\",\n  \"confidence\": \"high\",\n  \"search_query\": \"short fade haircut\",\n  \"fallback_message\": null\n}",
+  "usage": {
+   "prompt_tokens": 3331,
+   "completion_tokens": 74
+  }
+ },
+ "6179d19a1a388464": {
+  "tag": "vision",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"usable\": true,\n  \"service\": \"braids\",\n  \"hair_length\": \"long\",\n  \"texture\": \"unclear\",\n  \"color_work\": \"none\",\n  \"style_notes\": \"long, straight braids\",\n  \"confidence\": \"high\",\n  \"search_query\": \"long braids hairstyle\",\n  \"fallback_message\": null\n}",
+  "usage": {
+   "prompt_tokens": 3331,
+   "completion_tokens": 77
+  }
+ },
+ "ac9efc139bbb4847": {
+  "tag": "vision",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"usable\": true,\n  \"service\": \"haircut\",\n  \"hair_length\": \"medium\",\n  \"texture\": \"straight\",\n  \"color_work\": \"none\",\n  \"style_notes\": \"smooth, blunt cut\",\n  \"confidence\": \"high\",\n  \"search_query\": \"medium straight haircut\",\n  \"fallback_message\": null\n}",
+  "usage": {
+   "prompt_tokens": 3331,
+   "completion_tokens": 74
+  }
+ },
+ "2e38b9fd7c955eb5": {
+  "tag": "vision",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"usable\": false,\n  \"service\": \"unclear\",\n  \"hair_length\": \"unclear\",\n  \"texture\": \"unclear\",\n  \"color_work\": \"unclear\",\n  \"style_notes\": \"\",\n  \"confidence\": \"low\",\n  \"search_query\": \"\",\n  \"fallback_message\": \"Please provide a clearer photo of hair or a description.\"\n}",
+  "usage": {
+   "prompt_tokens": 3331,
+   "completion_tokens": 78
+  }
+ },
+ "b41e0710598a841c": {
+  "tag": "vision",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"usable\": false,\n  \"service\": \"unclear\",\n  \"hair_length\": \"unclear\",\n  \"texture\": \"unclear\",\n  \"color_work\": \"unclear\",\n  \"style_notes\": \"\",\n  \"confidence\": \"low\",\n  \"search_query\": \"\",\n  \"fallback_message\": \"Please provide a clearer photo or a description of the hair.\"\n}",
+  "usage": {
+   "prompt_tokens": 3331,
+   "completion_tokens": 79
+  }
+ },
+ "3b1fac7aa010be4c": {
+  "tag": "vision",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"usable\": true,\n  \"service\": \"color\",\n  \"hair_length\": \"long\",\n  \"texture\": \"wavy\",\n  \"color_work\": \"balayage\",\n  \"style_notes\": \"long wavy hair with balayage\",\n  \"confidence\": \"high\",\n  \"search_query\": \"long wavy balayage hair\",\n  \"fallback_message\": null\n}",
+  "usage": {
+   "prompt_tokens": 3331,
+   "completion_tokens": 82
+  }
+ }
+}

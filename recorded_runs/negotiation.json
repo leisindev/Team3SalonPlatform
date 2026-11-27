@@ -1,0 +1,398 @@
+{
+ "03aba592d864ebe8": {
+  "tag": "client_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"I would like to book a balayage service with Leah. I need a weekday appointment starting at 4:30 pm or later, and my budget is $205.\",\n  \"action\": \"propose\",\n  \"proposal\": null\n}",
+  "usage": {
+   "prompt_tokens": 449,
+   "completion_tokens": 55
+  }
+ },
+ "524520a6b123e578": {
+  "tag": "stylist_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"I can offer you a balayage appointment with Leah on Monday, November 2nd at 5:00 pm for $198, which is within your budget. Would that work for you?\",\n  \"action\": \"propose\",\n  \"proposal\": {\"slot_id\": \"ST05-20261102-1700\", \"price\": 198}\n}",
+  "usage": {
+   "prompt_tokens": 2027,
+   "completion_tokens": 79
+  }
+ },
+ "930f99c2a62cb88e": {
+  "tag": "client_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"Thank you for the offer. I would like to accept the appointment with Leah on Monday, November 2nd at 5:00 pm for $198.\",\n  \"action\": \"accept\",\n  \"proposal\": null\n}",
+  "usage": {
+   "prompt_tokens": 588,
+   "completion_tokens": 52
+  }
+ },
+ "d221144a19af2c72": {
+  "tag": "client_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"I would like to book a 240-minute extensions service with Priya. I can only come on a weekday starting at 3 pm or later, and my budget is $330.\",\n  \"action\": \"propose\",\n  \"proposal\": null\n}",
+  "usage": {
+   "prompt_tokens": 435,
+   "completion_tokens": 58
+  }
+ },
+ "6ffe8f4d2f8a75db": {
+  "tag": "stylist_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"I can offer you an overtime slot today from 3:00 PM to 7:00 PM for the extensions service at a price of $315, which is within your budget. Would you like to book this time?\",\n  \"action\": \"propose\",\n  \"proposal\": {\"slot_id\": \"ST07-20261102-1500-OT\", \"price\": 315}\n}",
+  "usage": {
+   "prompt_tokens": 1441,
+   "completion_tokens": 87
+  }
+ },
+ "8d313935e56d2ea6": {
+  "tag": "client_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"Thank you for the offer. I would like to propose a different time slot for the extensions service on a weekday, starting at 3 PM or later, at a price of $280.\",\n  \"action\": \"counter\",\n  \"proposal\": {\"slot_id\": \"ST07-20261102-1500-OT\", \"price\": 280}\n}",
+  "usage": {
+   "prompt_tokens": 593,
+   "completion_tokens": 79
+  }
+ },
+ "3416624e59aec158": {
+  "tag": "stylist_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"I appreciate your counter offer, but I cannot accept $280 for the extensions service as it is below our minimum price. The best I can offer is the overtime slot today from 3:00 PM to 7:00 PM for $315. Would you like to proceed with that?\",\n  \"action\": \"counter\",\n  \"proposal\": {\"slot_id\": \"ST07-20261102-1500-OT\", \"price\": 315.0}\n}",
+  "usage": {
+   "prompt_tokens": 1614,
+   "completion_tokens": 101
+  }
+ },
+ "350718eecd1a4649": {
+  "tag": "client_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"Thank you for your offer, but $315 is still above my budget. Unfortunately, I will have to decline this proposal.\",\n  \"action\": \"decline\",\n  \"proposal\": null\n}",
+  "usage": {
+   "prompt_tokens": 778,
+   "completion_tokens": 46
+  }
+ },
+ "6f0bfda6dc537135": {
+  "tag": "client_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"I would like to book a 180-minute braids service with Kofi on a weekday morning, starting no later than 11 am. However, my budget is limited to $160.\",\n  \"action\": \"propose\",\n  \"proposal\": null\n}",
+  "usage": {
+   "prompt_tokens": 433,
+   "completion_tokens": 59
+  }
+ },
+ "b80132eaeee7f879": {
+  "tag": "stylist_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"Thank you for your interest in booking with Kofi! The earliest available slot that fits your request is on Tuesday, November 3rd, from 9:00 AM to 12:00 PM for $180. Would you like to proceed with this option?\",\n  \"action\": \"propose\",\n  \"proposal\": {\"slot_id\": \"ST08-20261103-0900\", \"price\": 180}\n}",
+  "usage": {
+   "prompt_tokens": 2141,
+   "completion_tokens": 93
+  }
+ },
+ "3eeb589b060e91c2": {
+  "tag": "client_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"Thank you for the offer, but $180 is above my budget. Would you be able to accommodate a price of $140 for the same slot?\",\n  \"action\": \"counter\",\n  \"proposal\": {\"slot_id\": \"ST08-20261103-0900\", \"price\": 140}\n}",
+  "usage": {
+   "prompt_tokens": 586,
+   "completion_tokens": 69
+  }
+ },
+ "d7e671c65a1d5fc8": {
+  "tag": "stylist_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"I appreciate your understanding, but I cannot accept $140 for the service. The best I can offer is the Tuesday, November 3rd slot for $180, which is already discounted by 10%. Would you like to proceed with this option?\",\n  \"action\": \"counter\",\n  \"proposal\": {\"slot_id\": \"ST08-20261103-0900\", \"price\": 180}\n}",
+  "usage": {
+   "prompt_tokens": 2310,
+   "completion_tokens": 89
+  }
+ },
+ "9ddcab1226e491d7": {
+  "tag": "client_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"Thank you for your offer, but unfortunately, $180 is still above my budget. I would like to propose $150 for the Tuesday, November 3rd slot.\",\n  \"action\": \"counter\",\n  \"proposal\": {\"slot_id\": \"ST08-20261103-0900\", \"price\": 150}\n}",
+  "usage": {
+   "prompt_tokens": 751,
+   "completion_tokens": 73
+  }
+ },
+ "e14988ffac0ff3ff": {
+  "tag": "stylist_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"Thank you for your understanding, but I cannot accept $150 for the service. The best I can offer is the Tuesday, November 3rd slot for $180, which is already at a 10% discount. Would you like to proceed with this option?\",\n  \"action\": \"counter\",\n  \"proposal\": {\"slot_id\": \"ST08-20261103-0900\", \"price\": 180.0}\n}",
+  "usage": {
+   "prompt_tokens": 2479,
+   "completion_tokens": 94
+  }
+ },
+ "cb5e7556df094b78": {
+  "tag": "stylist_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"Thank you for your interest in booking with Priya! I can offer you an overtime slot on Tuesday, November 3rd, starting at 3:00 PM for $315, which is within your budget. Would you like to proceed with this option?\",\n  \"action\": \"propose\",\n  \"proposal\": {\"slot_id\": \"ST07-20261103-1500-OT\", \"price\": 315}\n}",
+  "usage": {
+   "prompt_tokens": 1433,
+   "completion_tokens": 94
+  }
+ },
+ "036eb1a8d1e402d9": {
+  "tag": "client_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"Thank you for the offer! I would like to accept the Tuesday, November 3rd slot at 3:00 PM for $315.\",\n  \"action\": \"accept\",\n  \"proposal\": null\n}",
+  "usage": {
+   "prompt_tokens": 592,
+   "completion_tokens": 49
+  }
+ },
+ "53ddc7e4e1abae00": {
+  "tag": "stylist_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"I appreciate your interest in booking with Kofi! Unfortunately, the earliest available slot for a 180-minute braids service is on Tuesday, November 3rd, from 9:00 AM to 12:00 PM, at the regular price of $200. If you're open to it, I can offer a 10% discount, bringing the price down to $180.\",\n  \"action\": \"propose\",\n  \"proposal\": {\"slot_id\": \"ST08-20261103-0900\", \"price\": 180}\n}",
+  "usage": {
+   "prompt_tokens": 2145,
+   "completion_tokens": 117
+  }
+ },
+ "b8c41f566652023a": {
+  "tag": "client_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"Thank you for the offer, but the price of $180 is still above my budget. I would appreciate it if you could propose a lower price for the Tuesday slot.\",\n  \"action\": \"counter\",\n  \"proposal\": {\"slot_id\": \"ST08-20261103-0900\", \"price\": 140}\n}",
+  "usage": {
+   "prompt_tokens": 614,
+   "completion_tokens": 73
+  }
+ },
+ "8b582dc36c8421f9": {
+  "tag": "stylist_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"I understand your budget concerns, but I cannot accept the proposed price of $140 for the Tuesday slot. The best I can offer is the previously mentioned price of $180 for the 9:00 AM slot on November 3rd. If this doesn't work for you, I recommend considering another stylist.\",\n  \"action\": \"decline\",\n  \"proposal\": null\n}",
+  "usage": {
+   "prompt_tokens": 2342,
+   "completion_tokens": 82
+  }
+ },
+ "37f7b839f781518d": {
+  "tag": "client_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"I would like to book a balayage service with Leah. My preferred start time is after 4:30 pm on a weekday, and I am looking to stay within my budget.\",\n  \"action\": \"propose\",\n  \"proposal\": null\n}",
+  "usage": {
+   "prompt_tokens": 492,
+   "completion_tokens": 58
+  }
+ },
+ "7bdee0fdd3117428": {
+  "tag": "stylist_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"I can offer you a balayage appointment with Leah on Monday, November 2nd at 5:00 PM for $198, which is a 10% discount. Would that work for you?\",\n  \"action\": \"propose\",\n  \"proposal\": {\"slot_id\": \"ST05-20261102-1700\", \"price\": 198}\n}",
+  "usage": {
+   "prompt_tokens": 2030,
+   "completion_tokens": 81
+  }
+ },
+ "804128474f2af211": {
+  "tag": "client_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"Thank you for the offer. I would like to accept the appointment with Leah on Monday, November 2nd at 5:00 PM for $198.\",\n  \"action\": \"accept\",\n  \"proposal\": null\n}",
+  "usage": {
+   "prompt_tokens": 645,
+   "completion_tokens": 52
+  }
+ },
+ "556a846d7cebddda": {
+  "tag": "client_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"I would like to book a 240-minute extensions service with Priya at Copper & Comb Salon. My client is available on weekdays starting at 3 pm or later and would prefer a price around $330.\",\n  \"action\": \"propose\",\n  \"proposal\": null\n}",
+  "usage": {
+   "prompt_tokens": 478,
+   "completion_tokens": 63
+  }
+ },
+ "6d1c45c4470f480b": {
+  "tag": "stylist_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"I can offer you an overtime slot today at 3:00 PM for the extensions service, priced at $350. If that doesn't work, I also have regular slots available tomorrow at 12:00 PM or 1:00 PM for $315. Please let me know what works best for you.\",\n  \"action\": \"propose\",\n  \"proposal\": {\"slot_id\": \"ST07-20261102-1500-OT\", \"price\": 350}\n}",
+  "usage": {
+   "prompt_tokens": 1440,
+   "completion_tokens": 104
+  }
+ },
+ "69d1c8cec53d3d15": {
+  "tag": "client_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"Thank you for the offer, but the price of $350 is above my budget. I would like to propose the regular slot tomorrow at 1:00 PM for $315.\",\n  \"action\": \"counter\",\n  \"proposal\": {\"slot_id\": \"ST07-20261103-1300\", \"price\": 315}\n}",
+  "usage": {
+   "prompt_tokens": 663,
+   "completion_tokens": 75
+  }
+ },
+ "da964618c3c57011": {
+  "tag": "stylist_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"I can accept your proposal for the regular slot tomorrow at 1:00 PM for $315. Looking forward to seeing you then!\",\n  \"action\": \"accept\",\n  \"proposal\": null\n}",
+  "usage": {
+   "prompt_tokens": 1605,
+   "completion_tokens": 47
+  }
+ },
+ "2b02a98393fa494b": {
+  "tag": "client_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"Thank you for accepting my proposal for the regular slot tomorrow at 1:00 PM for $315. I look forward to seeing you then!\",\n  \"action\": \"accept\",\n  \"proposal\": null\n}",
+  "usage": {
+   "prompt_tokens": 769,
+   "completion_tokens": 49
+  }
+ },
+ "cfd52f78e8d2328d": {
+  "tag": "client_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"I would like to book a 180-minute braids service with Kofi on a weekday morning, starting no later than 11 am. My budget is tight, so I hope we can find a suitable arrangement.\",\n  \"action\": \"propose\",\n  \"proposal\": null\n}",
+  "usage": {
+   "prompt_tokens": 476,
+   "completion_tokens": 64
+  }
+ },
+ "5a359a5251dc5534": {
+  "tag": "stylist_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"I can offer you a slot on Tuesday, November 3rd from 9:00 AM to 12:00 PM for the braids service at a price of $180. Would that work for you?\",\n  \"action\": \"propose\",\n  \"proposal\": {\"slot_id\": \"ST08-20261103-0900\", \"price\": 180}\n}",
+  "usage": {
+   "prompt_tokens": 2150,
+   "completion_tokens": 83
+  }
+ },
+ "a13836b8fb6b0531": {
+  "tag": "client_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"Thank you for the offer, but the price of $180 is above my budget. Could we adjust it to $140 for the same service on Tuesday, November 3rd?\",\n  \"action\": \"counter\",\n  \"proposal\": {\"slot_id\": \"ST08-20261103-0900\", \"price\": 140}\n}",
+  "usage": {
+   "prompt_tokens": 639,
+   "completion_tokens": 75
+  }
+ },
+ "86c89b13516d0243": {
+  "tag": "stylist_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"I appreciate your response, but I cannot accept the price of $140 for the braids service. The best I can offer is $180 for the Tuesday, November 3rd slot. Please let me know if that works for you.\",\n  \"action\": \"counter\",\n  \"proposal\": {\"slot_id\": \"ST08-20261103-0900\", \"price\": 180.0}\n}",
+  "usage": {
+   "prompt_tokens": 2315,
+   "completion_tokens": 89
+  }
+ },
+ "d3dbde6bf9126d70": {
+  "tag": "client_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"Thank you for your offer, but unfortunately, $180 is still beyond my budget. I would like to decline this proposal and explore other options if possible.\",\n  \"action\": \"decline\",\n  \"proposal\": null\n}",
+  "usage": {
+   "prompt_tokens": 808,
+   "completion_tokens": 52
+  }
+ },
+ "018bf18663d5331d": {
+  "tag": "client_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"My client is looking to book a balayage service with Leah at Bloom Hair Studio. They are available on weekdays after 4:30 pm and would like to keep the budget under $205.\",\n  \"action\": \"propose\",\n  \"proposal\": null\n}",
+  "usage": {
+   "prompt_tokens": 536,
+   "completion_tokens": 60
+  }
+ },
+ "bacd0363a4a6288c": {
+  "tag": "stylist_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"I can offer you a slot for the balayage service on Monday, November 2nd, starting at 5:00 PM for $198, which includes a 10% discount. Would that work for you?\",\n  \"action\": \"propose\",\n  \"proposal\": {\"slot_id\": \"ST05-20261102-1700\", \"price\": 198}\n}",
+  "usage": {
+   "prompt_tokens": 2071,
+   "completion_tokens": 84
+  }
+ },
+ "b642c9b2b44eca69": {
+  "tag": "client_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"Thank you for the offer! I would like to accept the slot for the balayage service on Monday, November 2nd, starting at 5:00 PM for $198.\",\n  \"action\": \"accept\",\n  \"proposal\": null\n}",
+  "usage": {
+   "prompt_tokens": 696,
+   "completion_tokens": 57
+  }
+ },
+ "43f39cb4febae6f3": {
+  "tag": "client_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"My client is looking to book a 240-minute extensions service with Priya at Copper & Comb Salon. They can only come on a weekday, starting at 3 pm or later, and would like to keep the price under $330.\",\n  \"action\": \"propose\",\n  \"proposal\": null\n}",
+  "usage": {
+   "prompt_tokens": 522,
+   "completion_tokens": 69
+  }
+ },
+ "bc2961334551b074": {
+  "tag": "stylist_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"I can offer you an overtime slot today at 3:00 PM for the extensions service. The price would be $350, but I can provide a 10% discount, bringing it to $315. Would you like to book this slot?\",\n  \"action\": \"propose\",\n  \"proposal\": {\"slot_id\": \"ST07-20261102-1500-OT\", \"price\": 315}\n}",
+  "usage": {
+   "prompt_tokens": 1483,
+   "completion_tokens": 92
+  }
+ },
+ "a00756d716e9afb0": {
+  "tag": "client_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"Thank you for the offer. I would like to accept the slot today at 3:00 PM for the extensions service at the discounted price of $315.\",\n  \"action\": \"accept\",\n  \"proposal\": null\n}",
+  "usage": {
+   "prompt_tokens": 699,
+   "completion_tokens": 52
+  }
+ },
+ "c74c5b33b6e7fa24": {
+  "tag": "client_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"I would like to book a 180-minute braids service with Kofi on a weekday morning, starting no later than 11 am. My budget is tight, so I hope we can find a suitable arrangement.\",\n  \"action\": \"propose\",\n  \"proposal\": null\n}",
+  "usage": {
+   "prompt_tokens": 520,
+   "completion_tokens": 64
+  }
+ },
+ "c5f09c6ed55b9a9e": {
+  "tag": "stylist_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"I can offer you a regular slot on Tuesday, November 3rd, from 9:00 AM to 12:00 PM for your braids service. The price would be $180 after a 10% discount.\",\n  \"action\": \"propose\",\n  \"proposal\": {\"slot_id\": \"ST08-20261103-0900\", \"price\": 180}\n}",
+  "usage": {
+   "prompt_tokens": 2187,
+   "completion_tokens": 86
+  }
+ },
+ "e8bf257ec9040c21": {
+  "tag": "client_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"Thank you for the offer, but the price of $180 is above my budget. Could we adjust the price to $140 for the same time slot?\",\n  \"action\": \"counter\",\n  \"proposal\": {\"slot_id\": \"ST08-20261103-0900\", \"price\": 140}\n}",
+  "usage": {
+   "prompt_tokens": 686,
+   "completion_tokens": 70
+  }
+ },
+ "01108efa30d02a87": {
+  "tag": "stylist_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"I appreciate your counter offer, but I cannot accept $140 for the service. The best I can offer is the regular slot on Tuesday, November 3rd, from 9:00 AM to 12:00 PM for $180 after the discount.\",\n  \"action\": \"counter\",\n  \"proposal\": {\"slot_id\": \"ST08-20261103-0900\", \"price\": 180.0}\n}",
+  "usage": {
+   "prompt_tokens": 2350,
+   "completion_tokens": 93
+  }
+ },
+ "374392e8c80798cd": {
+  "tag": "client_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"Thank you for your response. Unfortunately, $180 is still beyond my budget. I would like to propose $150 for the same time slot instead.\",\n  \"action\": \"counter\",\n  \"proposal\": {\"slot_id\": \"ST08-20261103-0900\", \"price\": 150}\n}",
+  "usage": {
+   "prompt_tokens": 854,
+   "completion_tokens": 69
+  }
+ },
+ "20f3e479f49f3d2c": {
+  "tag": "stylist_agent",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"message\": \"I understand your budget concerns, but I cannot accept $150 for the service. The best I can offer is the regular slot on Tuesday, November 3rd, from 9:00 AM to 12:00 PM for $180 after the discount.\",\n  \"action\": \"counter\",\n  \"proposal\": {\"slot_id\": \"ST08-20261103-0900\", \"price\": 180.0}\n}",
+  "usage": {
+   "prompt_tokens": 2517,
+   "completion_tokens": 93
+  }
+ }
+}

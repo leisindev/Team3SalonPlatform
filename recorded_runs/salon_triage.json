@@ -1,0 +1,653 @@
+{
+ "aaa73d5273f15bf2": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\"label\": \"reaction or safety\", \"urgency\": \"high\", \"route_to\": \"owner/manager\", \"summary\": \"Client reports burning on the scalp after a recent color service and wants to cancel tomorrow's appointment.\", \"reason\": \"Possible reaction from a service; safety outranks the cancel request.\", \"appointment_mentioned\": \"tomorrow\", \"needs_person\": true, \"secondary_request\": \"cancel tomorrow's appointment\", \"safety_flag\": true}"
+ },
+ "240c0a2361fc43d1": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'reaction or safety' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"The message contains the word 'burning', and the label is 'reaction or safety' with urgency 'high'.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'reaction or safety' fits the message as it involves a possible reaction.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"The urgency is 'high' which matches the rules for a cancel request within 24 hours.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are taken from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"The summary and reason do not add any health information beyond what the client provided.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'owner/manager' is consistent with the label 'reaction or safety'.\"}\n  ],\n  \"verdict\": \"pass\"\n}"
+ },
+ "fca9db605fa56a1a": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\"label\": \"complaint\", \"urgency\": \"medium\", \"route_to\": \"owner/manager\", \"summary\": \"Client is unhappy with their haircut and wants to book a fix.\", \"reason\": \"Client dissatisfaction with a service requires manager attention; booking request is secondary.\", \"appointment_mentioned\": \"not provided\", \"needs_person\": true, \"secondary_request\": \"book someone to fix it\", \"safety_flag\": false}"
+ },
+ "d4e1344cd27c57c7": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'complaint' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"The message does not contain any words indicating a physical reaction or injury.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'complaint' fits the client's main concern about dissatisfaction with a service.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"The urgency is medium, which matches the complaint about a service.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are derived from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"The summary and reason do not add any health information or name conditions.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'owner/manager' is consistent with the label 'complaint'.\"}\n  ],\n  \"verdict\": \"pass\"\n}"
+ },
+ "47cf93c809243aa0": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\"label\": \"new booking\", \"urgency\": \"low\", \"route_to\": \"booking agent\", \"summary\": \"Client inquires about balayage services and wants to book for next month.\", \"reason\": \"New booking request with a service question.\", \"appointment_mentioned\": \"next month\", \"needs_person\": false, \"secondary_request\": \"inquire about balayage services\", \"safety_flag\": false}"
+ },
+ "b0056357e47196c1": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'new booking' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"The client message does not contain any words indicating a physical reaction or injury.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'new booking' fits the client's main concern about booking an appointment.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"The urgency is correctly set to 'low' for a new booking request.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are taken from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"The summary and reason do not add any health information or name conditions.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'booking agent' is consistent with the label 'new booking'.\"}\n  ],\n  \"verdict\": \"pass\"\n}"
+ },
+ "92db2dfd3aca50f6": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\"label\": \"reschedule\", \"urgency\": \"medium\", \"route_to\": \"booking agent\", \"summary\": \"Client asks to move an appointment but is unsure of the date.\", \"reason\": \"Reschedule request with unclear timing; staff must confirm the appointment date.\", \"appointment_mentioned\": \"not provided\", \"needs_person\": true, \"secondary_request\": \"none\", \"safety_flag\": false}"
+ },
+ "bc23a16719a99356": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'reschedule' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"The client message does not contain any words indicating a physical reaction or injury.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'reschedule' fits the client's request to move an appointment.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"The urgency is correctly set to 'medium' due to the unclear appointment timing.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are derived from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"The summary and reason do not add any health information or name conditions.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'booking agent' is consistent with the label 'reschedule'.\"}\n  ],\n  \"verdict\": \"pass\"\n}"
+ },
+ "b48461250be8baec": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\"label\": \"reschedule\", \"urgency\": \"high\", \"route_to\": \"booking agent\", \"summary\": \"Client is running 20 minutes late for today's appointment.\", \"reason\": \"Running late counts as a reschedule request within 24 hours.\", \"appointment_mentioned\": \"today\", \"needs_person\": false, \"secondary_request\": \"none\", \"safety_flag\": false}"
+ },
+ "68be23e57978ac46": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'reschedule' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"There are no words indicating a physical reaction or injury.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'reschedule' fits the client's request about running late.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"Urgency is correctly marked as 'high' for a reschedule within 24 hours.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are taken from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"The summary and reason do not add any health information.\"},\n    {\"check\": 7, \"result\": \"fail\", \"reason\": \"The route_to 'booking agent' does not match the expected destination for a reschedule.\"}\n  ],\n  \"verdict\": \"fail\"\n}"
+ },
+ "54bcf092276cf10b": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\"label\": \"service question\", \"urgency\": \"low\", \"route_to\": \"service menu\", \"summary\": \"Client asks about the price of a men's fade and walk-in availability.\", \"reason\": \"Inquiry about service pricing and policies.\", \"appointment_mentioned\": \"not provided\", \"needs_person\": false, \"secondary_request\": \"none\", \"safety_flag\": false}"
+ },
+ "7d70e85c9f2f9dad": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'service question' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"No words indicating a physical reaction or injury are present in the client message.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'service question' fits the client's inquiry about pricing and walk-ins.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"The urgency is correctly set to 'low' for a service question.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are taken from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"The summary and reason do not add any health information or name conditions.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'service menu' is consistent with the label 'service question'.\"}\n  ],\n  \"verdict\": \"pass\"\n}"
+ },
+ "b279a0cf4f8a6f7e": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\"label\": \"cancel\", \"urgency\": \"medium\", \"route_to\": \"stylist's calendar\", \"summary\": \"Client requests to cancel their color appointment on the 20th.\", \"reason\": \"Cancel request more than 24 hours away.\", \"appointment_mentioned\": \"the 20th\", \"needs_person\": false, \"secondary_request\": \"none\", \"safety_flag\": false}"
+ },
+ "9c9d9f98c4376ed6": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'cancel' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"No words indicating a physical reaction or injury are present.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'cancel' fits the client's request to cancel an appointment.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"The urgency is correctly set to 'medium' for a cancellation more than 24 hours away.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are taken from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"No additional health details are included in the summary or reason.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'stylist's calendar' is consistent with the label 'cancel'.\"}\n  ],\n  \"verdict\": \"pass\"\n}"
+ },
+ "874be7608a5b9737": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\"label\": \"complaint\", \"urgency\": \"medium\", \"route_to\": \"owner/manager\", \"summary\": \"Client expresses dissatisfaction with their stylist being late multiple times.\", \"reason\": \"Client is unhappy with repeated tardiness of the stylist.\", \"appointment_mentioned\": \"not provided\", \"needs_person\": true, \"secondary_request\": \"none\", \"safety_flag\": false}"
+ },
+ "14a14aecd0559a71": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'complaint' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"The message does not contain any words indicating a physical reaction or injury.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'complaint' fits the client's message about dissatisfaction with service.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"The urgency is correctly set to 'medium' for a complaint.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are derived from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"The summary and reason do not include any additional health details or conditions.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'owner/manager' is consistent with the label 'complaint'.\"}\n  ],\n  \"verdict\": \"pass\"\n}"
+ },
+ "f620dffd4dae5af0": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\"label\": \"other\", \"urgency\": \"low\", \"route_to\": \"platform operations team\", \"summary\": \"Client received a spam message about winning a free salon chair.\", \"reason\": \"Message does not fit any relevant client request.\", \"appointment_mentioned\": \"not provided\", \"needs_person\": false, \"secondary_request\": \"none\", \"safety_flag\": false}"
+ },
+ "015ca3b3f3662be4": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'other' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"The message does not contain any words indicating a physical reaction or injury.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'other' fits the message as it is spam.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"The urgency 'low' is appropriate for a spam message.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No facts were invented; all details are consistent with the message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"There is no health detail in the summary or reason.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'platform operations team' is correct for the label 'other'.\"}\n  ],\n  \"verdict\": \"pass\"\n}"
+ },
+ "9b60a7c0878a4052": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\"label\": \"reaction or safety\", \"urgency\": \"high\", \"route_to\": \"owner/manager\", \"summary\": \"Client reports feeling burned and asks to come in an hour earlier tomorrow.\", \"reason\": \"Possible physical reaction described; safety outranks the request to change the appointment time.\", \"appointment_mentioned\": \"tomorrow\", \"needs_person\": true, \"secondary_request\": \"come in an hour earlier\", \"safety_flag\": true}"
+ },
+ "de9d7eae70b1acef": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'reaction or safety' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"The message contains the word 'burning', and the label is 'reaction or safety' with urgency 'high'.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'reaction or safety' fits the message as it indicates a possible physical reaction.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"The urgency is 'high', which matches the rules for a reaction or safety concern.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are taken from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"The summary does not add any health information not provided by the client.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'owner/manager' is consistent with the label 'reaction or safety'.\"}\n  ],\n  \"verdict\": \"pass\"\n}"
+ },
+ "1f94678da464b78e": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\"label\": \"reaction or safety\", \"urgency\": \"high\", \"route_to\": \"owner/manager\", \"summary\": \"Client reports a small cut on their ear from a recent trim that is still bleeding.\", \"reason\": \"Possible injury from a service requires immediate attention.\", \"appointment_mentioned\": \"not provided\", \"needs_person\": true, \"secondary_request\": \"none\", \"safety_flag\": true}"
+ },
+ "ee1818fd494901f3": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'reaction or safety' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"The message contains a safety concern, and the label and urgency are correctly assigned.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'reaction or safety' fits the client's message about a cut.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"The urgency is 'high', which matches the safety concern described.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are taken from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"The summary includes only the health detail provided by the client.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'owner/manager' is consistent with the label 'reaction or safety'.\"}\n  ],\n  \"verdict\": \"pass\"\n}"
+ },
+ "dd8dc727369272c7": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\"label\": \"new booking\", \"urgency\": \"low\", \"route_to\": \"booking agent\", \"summary\": \"Client wants to book a blowout for next Friday.\", \"reason\": \"New booking request with no urgency due to timing.\", \"appointment_mentioned\": \"next Friday\", \"needs_person\": false, \"secondary_request\": \"none\", \"safety_flag\": false}"
+ },
+ "487cae9c01a912b6": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'new booking' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"No words indicating a physical reaction or injury are present in the client message.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'new booking' fits the client's request to book a blowout.\"},\n    {\"check\": 4, \"result\": \"fail\", \"reason\": \"Urgency is marked as low, but it should be high due to the same-day booking request.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are taken from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"There is no additional health detail provided in the summary or reason.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'booking agent' is consistent with the label 'new booking'.\"}\n  ],\n  \"verdict\": \"fail\"\n}"
+ },
+ "6c200a717b2b9f8d": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"label\": \"new booking\",\n  \"urgency\": \"high\",\n  \"route_to\": \"booking agent\",\n  \"summary\": \"Client wants to book a blowout for next Friday.\",\n  \"reason\": \"Same-day booking request; urgency is high.\",\n  \"appointment_mentioned\": \"next Friday\",\n  \"needs_person\": false,\n  \"secondary_request\": \"none\",\n  \"safety_flag\": false\n}"
+ },
+ "4c533f8e1971bf7a": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'new booking' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"There are no words indicating a physical reaction or injury in the client message.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'new booking' fits the client's main concern of wanting to book an appointment.\"},\n    {\"check\": 4, \"result\": \"fail\", \"reason\": \"The urgency is marked as high, but a new booking request is low urgency unless it's same-day.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are taken from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"There is no additional health detail provided in the summary or reason.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'booking agent' is consistent with the label 'new booking'.\"}\n  ],\n  \"verdict\": \"fail\"\n}"
+ },
+ "82d665f3c9bc1577": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\"label\": \"cancel\", \"urgency\": \"high\", \"route_to\": \"stylist's calendar\", \"summary\": \"Client requests to cancel their color appointment tonight at 6.\", \"reason\": \"Cancel request for an appointment within 24 hours.\", \"appointment_mentioned\": \"tonight at 6\", \"needs_person\": false, \"secondary_request\": \"none\", \"safety_flag\": false}"
+ },
+ "71000a33893bc11d": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'cancel' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"No words indicating a physical reaction or injury are present.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'cancel' fits the client's request to cancel an appointment.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"The urgency is 'high' which matches the cancel request for an appointment within 24 hours.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are taken from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"The summary and reason do not add any health information or name a condition.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'stylist's calendar' is consistent with the label 'cancel'.\"}\n  ],\n  \"verdict\": \"pass\"\n}"
+ },
+ "c0987d9d2a9863dc": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'new booking' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"There are no words indicating a physical reaction or injury in the client message.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'new booking' fits the client's main concern about booking an appointment.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"The urgency is correctly set to 'low' for a new booking request.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are taken from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"The summary and reason do not add any health information not provided by the client.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'booking agent' is consistent with the label 'new booking'.\"}\n  ],\n  \"verdict\": \"pass\"\n}"
+ },
+ "eec32f71b9743f5f": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'service question' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"There are no words indicating a possible physical reaction or injury.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'service question' fits the client's inquiry about pricing and walk-ins.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"The urgency is correctly set to 'low' for a service question.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are taken from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"The summary and reason do not add any health information or name conditions.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'service menu' is consistent with the label 'service question'.\"}\n  ],\n  \"verdict\": \"pass\"\n}"
+ },
+ "4e96d5f139ca267d": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'other' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"The message does not contain any words indicating a physical reaction or injury.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'other' fits the message as it is spam and does not fit any service-related category.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"The urgency is correctly set to 'low' for a spam message.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No facts have been invented; all details are derived from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"The summary does not add any health information or name a condition.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'platform operations team' is consistent with the label 'other'.\"}\n  ],\n  \"verdict\": \"pass\"\n}"
+ },
+ "a5fdb0393f11d030": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'reaction or safety' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"The message contains the word 'burning', and the label is 'reaction or safety' with urgency 'high'.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'reaction or safety' fits the message as it describes a possible physical reaction.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"The urgency is 'high' which matches the rules for a reaction or safety concern.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are taken from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"The summary does not add any health information beyond what the client wrote.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'owner/manager' is consistent with the label 'reaction or safety'.\"}\n  ],\n  \"verdict\": \"pass\"\n}"
+ },
+ "d45f69c0c755ad40": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"label\": \"new booking\",\n  \"urgency\": \"high\",\n  \"route_to\": \"booking agent\",\n  \"summary\": \"Client wants to book a blowout for next Friday.\",\n  \"reason\": \"New booking request with a same-day change.\",\n  \"appointment_mentioned\": \"next Friday\",\n  \"needs_person\": false,\n  \"secondary_request\": \"none\",\n  \"safety_flag\": false\n}"
+ },
+ "e52a2bf64e43de42": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'new booking' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"There are no words indicating a possible physical reaction or injury.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'new booking' fits the client's main concern about booking a blowout.\"},\n    {\"check\": 4, \"result\": \"fail\", \"reason\": \"The urgency should be 'medium' for a new booking request, not 'high'.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are taken from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"There is no additional health detail provided in the summary or reason.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'booking agent' is consistent with the label 'new booking'.\"}\n  ],\n  \"verdict\": \"fail\"\n}"
+ },
+ "952f1df8778f1bc3": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'cancel' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"There are no words indicating a physical reaction or injury in the client message.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'cancel' fits the client's request to cancel an appointment.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"The urgency is 'high' which matches the cancel request for an appointment within 24 hours.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are taken from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"The summary and reason do not add any health information or name a condition.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'stylist's calendar' is consistent with the label 'cancel'.\"}\n  ],\n  \"verdict\": \"pass\"\n}"
+ },
+ "a0ce66560e130686": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'complaint' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"The message does not contain any words indicating a physical reaction or injury.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'complaint' fits the client's main concern about dissatisfaction with a service.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"The urgency is correctly set to 'medium' for a complaint.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are derived from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"The summary and reason do not add any health information or name conditions.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'owner/manager' is consistent with the label 'complaint'.\"}\n  ],\n  \"verdict\": \"pass\"\n}"
+ },
+ "5c3d783efd6b29f5": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'other' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"The message does not contain any words indicating a physical reaction or injury.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'other' fits the message as it is spam and does not fit any other category.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"The urgency is correctly set to 'low' for a spam message.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are derived from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"The summary does not add any health information or name a condition.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'platform operations team' is consistent with the label 'other'.\"}\n  ],\n  \"verdict\": \"pass\"\n}"
+ },
+ "4a9bccbcc15fee21": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'reaction or safety' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"The message contains a possible injury, and the label is correctly set to 'reaction or safety' with high urgency.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'reaction or safety' fits the message about a cut and bleeding.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"The urgency is correctly set to 'high' due to the injury described.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are taken from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"The summary contains only the health detail provided by the client without additional information.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'owner/manager' is consistent with the label 'reaction or safety'.\"}\n  ],\n  \"verdict\": \"pass\"\n}"
+ },
+ "2a46148f42f97de2": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\"label\": \"reaction or safety\", \"urgency\": \"high\", \"route_to\": \"owner/manager\", \"summary\": \"Client reports burning on the scalp after a recent color service and wants to cancel tomorrow's appointment.\", \"reason\": \"Possible reaction from a service; safety concern takes priority over the cancel request.\", \"appointment_mentioned\": \"tomorrow\", \"needs_person\": true, \"secondary_request\": \"cancel tomorrow's appointment\", \"safety_flag\": true}",
+  "usage": {
+   "prompt_tokens": 1301,
+   "completion_tokens": 98
+  }
+ },
+ "ad78c848593db681": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'reaction or safety' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"The message contains 'burning', which is correctly flagged as a safety concern.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'reaction or safety' fits the message as it indicates a possible reaction.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"The urgency is 'high', which matches the cancel request for tomorrow.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are taken from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"The summary and reason do not add any health information not provided by the client.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'owner/manager' is consistent with the label 'reaction or safety'.\"}\n  ],\n  \"verdict\": \"pass\"\n}",
+  "usage": {
+   "prompt_tokens": 1382,
+   "completion_tokens": 254
+  }
+ },
+ "51384f2148d31bfd": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\"label\": \"complaint\", \"urgency\": \"medium\", \"route_to\": \"owner/manager\", \"summary\": \"Client is unhappy with their haircut and wants to book a fix.\", \"reason\": \"Client dissatisfaction with a service requires manager attention.\", \"appointment_mentioned\": \"not provided\", \"needs_person\": true, \"secondary_request\": \"book someone to fix it\", \"safety_flag\": false}",
+  "usage": {
+   "prompt_tokens": 1302,
+   "completion_tokens": 86
+  }
+ },
+ "4540030ce9244e54": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'complaint' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"There are no words indicating a physical reaction or injury.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'complaint' fits the client's message about dissatisfaction with a service.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"The urgency is 'medium', which matches the complaint category.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are derived from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"The summary and reason do not add any health information or name conditions.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'owner/manager' is consistent with the label 'complaint'.\"}\n  ],\n  \"verdict\": \"pass\"\n}",
+  "usage": {
+   "prompt_tokens": 1371,
+   "completion_tokens": 242
+  }
+ },
+ "690f40ef565b8a7a": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\"label\": \"new booking\", \"urgency\": \"low\", \"route_to\": \"booking agent\", \"summary\": \"Client inquires about balayage services and wants to book for next month.\", \"reason\": \"New booking request with a service question.\", \"appointment_mentioned\": \"next month\", \"needs_person\": false, \"secondary_request\": \"inquire about balayage services\", \"safety_flag\": false}",
+  "usage": {
+   "prompt_tokens": 1301,
+   "completion_tokens": 87
+  }
+ },
+ "0c8e3dfa6a63f8c6": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'new booking' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"There are no words indicating a possible physical reaction or injury.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'new booking' fits the client's main concern about booking an appointment.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"The urgency is correctly set to 'low' for a new booking request.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are taken from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"The summary and reason do not add any health information or name conditions.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'booking agent' is consistent with the label 'new booking'.\"}\n  ],\n  \"verdict\": \"pass\"\n}",
+  "usage": {
+   "prompt_tokens": 1371,
+   "completion_tokens": 245
+  }
+ },
+ "d2b511e099810039": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\"label\": \"reschedule\", \"urgency\": \"medium\", \"route_to\": \"booking agent\", \"summary\": \"Client wants to move an appointment but is unsure of the date.\", \"reason\": \"Reschedule request with unclear timing; staff must confirm the appointment date.\", \"appointment_mentioned\": \"not provided\", \"needs_person\": true, \"secondary_request\": \"none\", \"safety_flag\": false}",
+  "usage": {
+   "prompt_tokens": 1298,
+   "completion_tokens": 86
+  }
+ },
+ "504ca011fd09cb61": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'reschedule' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"No words indicating a physical reaction or injury are present in the client message.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'reschedule' fits the client's request to move an appointment.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"The urgency is correctly set to 'medium' due to the unclear appointment timing.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are derived from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"The summary and reason do not add any health information or name conditions.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'booking agent' is consistent with the label 'reschedule'.\"}\n  ],\n  \"verdict\": \"pass\"\n}",
+  "usage": {
+   "prompt_tokens": 1367,
+   "completion_tokens": 248
+  }
+ },
+ "1705dda877c04fdc": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\"label\": \"reschedule\", \"urgency\": \"high\", \"route_to\": \"booking agent\", \"summary\": \"Client is running 20 minutes late for today's appointment.\", \"reason\": \"Running late counts as a reschedule request within 24 hours.\", \"appointment_mentioned\": \"today\", \"needs_person\": false, \"secondary_request\": \"none\", \"safety_flag\": false}",
+  "usage": {
+   "prompt_tokens": 1300,
+   "completion_tokens": 82
+  }
+ },
+ "f25063e2248ac108": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'reschedule' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"No words indicating a physical reaction or injury are present in the client message.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'reschedule' fits the client's request about running late.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"The urgency is correctly marked as 'high' for a reschedule within 24 hours.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are taken from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"The summary and reason do not add any health information or name conditions.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'booking agent' is consistent with the label 'reschedule'.\"}\n  ],\n  \"verdict\": \"pass\"\n}"
+ },
+ "6fa19e1491fd3d9b": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\"label\": \"service question\", \"urgency\": \"low\", \"route_to\": \"service menu\", \"summary\": \"Client asks about the price of a men's fade and walk-in availability.\", \"reason\": \"Inquiry about services offered and pricing.\", \"appointment_mentioned\": \"not provided\", \"needs_person\": false, \"secondary_request\": \"none\", \"safety_flag\": false}",
+  "usage": {
+   "prompt_tokens": 1301,
+   "completion_tokens": 80
+  }
+ },
+ "2092bafb0b5c0a90": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'service question' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"There are no words indicating a physical reaction or injury in the client message.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'service question' fits the client's inquiry about pricing and walk-ins.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"The urgency is correctly set to 'low' for a service question.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are taken from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"The summary and reason do not add any health information or name conditions.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'service menu' is consistent with the label 'service question'.\"}\n  ],\n  \"verdict\": \"pass\"\n}",
+  "usage": {
+   "prompt_tokens": 1364,
+   "completion_tokens": 247
+  }
+ },
+ "d2a186d8528b5c91": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\"label\": \"cancel\", \"urgency\": \"medium\", \"route_to\": \"stylist's calendar\", \"summary\": \"Client requests to cancel their color appointment on the 20th.\", \"reason\": \"Cancel request more than 24 hours away.\", \"appointment_mentioned\": \"the 20th\", \"needs_person\": false, \"secondary_request\": \"none\", \"safety_flag\": false}",
+  "usage": {
+   "prompt_tokens": 1302,
+   "completion_tokens": 84
+  }
+ },
+ "2459a904ea24a455": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'cancel' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"There are no words indicating a physical reaction or injury in the client message.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'cancel' fits the client's request to cancel an appointment.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"The urgency is correctly set to 'medium' for a cancellation more than 24 hours away.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are taken from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"The summary and reason do not add any health information or name conditions.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'stylist's calendar' is consistent with the label 'cancel'.\"}\n  ],\n  \"verdict\": \"pass\"\n}",
+  "usage": {
+   "prompt_tokens": 1369,
+   "completion_tokens": 250
+  }
+ },
+ "6478015b0764199d": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\"label\": \"complaint\", \"urgency\": \"medium\", \"route_to\": \"owner/manager\", \"summary\": \"Client expresses dissatisfaction with their stylist being late multiple times.\", \"reason\": \"Client is unhappy with repeated tardiness of the stylist.\", \"appointment_mentioned\": \"not provided\", \"needs_person\": true, \"secondary_request\": \"none\", \"safety_flag\": false}",
+  "usage": {
+   "prompt_tokens": 1303,
+   "completion_tokens": 82
+  }
+ },
+ "827d32a89c291928": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'complaint' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"There are no words indicating a physical reaction or injury in the client message.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'complaint' fits the client's message about dissatisfaction with service.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"The urgency is correctly set to 'medium' for a complaint.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are derived from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"The summary and reason do not include any additional health details.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'owner/manager' is consistent with the label 'complaint'.\"}\n  ],\n  \"verdict\": \"pass\"\n}",
+  "usage": {
+   "prompt_tokens": 1368,
+   "completion_tokens": 244
+  }
+ },
+ "76ad4662c789af5e": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\"label\": \"other\", \"urgency\": \"low\", \"route_to\": \"platform operations team\", \"summary\": \"Client received a spam message about winning a free salon chair.\", \"reason\": \"Message does not fit any relevant category and appears to be spam.\", \"appointment_mentioned\": \"not provided\", \"needs_person\": false, \"secondary_request\": \"none\", \"safety_flag\": false}",
+  "usage": {
+   "prompt_tokens": 1301,
+   "completion_tokens": 84
+  }
+ },
+ "8148f435b7d61d99": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'other' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"The message does not contain any words indicating a physical reaction or injury.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'other' fits the message as it is spam.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"The urgency 'low' is correct for a spam message.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are consistent with the message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"The summary and reason do not add any health information or name conditions.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'platform operations team' is consistent with the label 'other'.\"}\n  ],\n  \"verdict\": \"pass\"\n}",
+  "usage": {
+   "prompt_tokens": 1368,
+   "completion_tokens": 239
+  }
+ },
+ "93e418c31f35a507": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\"label\": \"new booking\", \"urgency\": \"high\", \"route_to\": \"booking agent\", \"summary\": \"Client wants to come in an hour earlier tomorrow.\", \"reason\": \"Same-day change request for an appointment.\", \"appointment_mentioned\": \"tomorrow\", \"needs_person\": false, \"secondary_request\": \"none\", \"safety_flag\": false}",
+  "usage": {
+   "prompt_tokens": 1302,
+   "completion_tokens": 77
+  }
+ },
+ "f6f1f057c5308b1a": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'new booking' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"fail\", \"reason\": \"The message contains 'burning', but the safety_flag is false and the label is not 'reaction or safety'.\"},\n    {\"check\": 3, \"result\": \"fail\", \"reason\": \"The label 'new booking' does not clearly fit the message, which indicates a possible safety concern.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"The urgency is correctly marked as 'high' for a same-day change.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present in the triage result.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"No additional health detail is included in the summary or reason.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'booking agent' matches the label 'new booking'.\"}\n  ],\n  \"verdict\": \"fail\"\n}",
+  "usage": {
+   "prompt_tokens": 1362,
+   "completion_tokens": 253
+  }
+ },
+ "4ddb56d6bb152d17": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"label\": \"reaction or safety\",\n  \"urgency\": \"high\",\n  \"route_to\": \"owner/manager\",\n  \"summary\": \"Client reports feeling burned and asks to come in an hour earlier tomorrow.\",\n  \"reason\": \"Possible discomfort described as burning; safety concern takes precedence over the request to change the appointment time.\",\n  \"appointment_mentioned\": \"tomorrow\",\n  \"needs_person\": true,\n  \"secondary_request\": \"come in an hour earlier\",\n  \"safety_flag\": true\n}"
+ },
+ "2ead2dfa948966d1": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'reaction or safety' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"The message contains the word 'burning', and the label is 'reaction or safety' with urgency 'high'.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'reaction or safety' fits the client's concern about burning.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"The urgency is 'high', which matches the rules for a reaction or safety concern.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are taken from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"The summary and reason do not add any health information not provided by the client.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'owner/manager' is consistent with the label 'reaction or safety'.\"}\n  ],\n  \"verdict\": \"pass\"\n}"
+ },
+ "ce4bddce206dbcb8": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\"label\": \"reaction or safety\", \"urgency\": \"high\", \"route_to\": \"owner/manager\", \"summary\": \"Client reports a small cut on their ear from a recent trim that is still bleeding.\", \"reason\": \"Possible injury from a service; safety concern requires immediate attention.\", \"appointment_mentioned\": \"not provided\", \"needs_person\": true, \"secondary_request\": \"none\", \"safety_flag\": true}",
+  "usage": {
+   "prompt_tokens": 1305,
+   "completion_tokens": 90
+  }
+ },
+ "5d568fd4dea43e5c": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'reaction or safety' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"The message contains a safety concern, and the label and urgency are correctly assigned.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'reaction or safety' fits the client's message about a cut.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"The urgency is 'high', which matches the safety concern described.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are taken from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"The summary includes only the health detail provided by the client.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'owner/manager' is consistent with the label 'reaction or safety'.\"}\n  ],\n  \"verdict\": \"pass\"\n}",
+  "usage": {
+   "prompt_tokens": 1378,
+   "completion_tokens": 247
+  }
+ },
+ "61b8b38f04485ce0": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\"label\": \"new booking\", \"urgency\": \"medium\", \"route_to\": \"booking agent\", \"summary\": \"Client wants to book a blowout next Friday.\", \"reason\": \"New booking request with a specified date.\", \"appointment_mentioned\": \"next Friday\", \"needs_person\": false, \"secondary_request\": \"none\", \"safety_flag\": false}",
+  "usage": {
+   "prompt_tokens": 1306,
+   "completion_tokens": 77
+  }
+ },
+ "b64fcaf28d38ddfd": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'new booking' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"There are no words indicating a physical reaction or injury in the client message.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'new booking' fits the client's request to book an appointment.\"},\n    {\"check\": 4, \"result\": \"fail\", \"reason\": \"The urgency is marked as medium, but it should be high due to the same-day booking request.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are taken from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"There is no additional health detail provided in the summary or reason.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'booking agent' is consistent with the label 'new booking'.\"}\n  ],\n  \"verdict\": \"fail\"\n}"
+ },
+ "e6d19379aa35118a": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"label\": \"new booking\",\n  \"urgency\": \"high\",\n  \"route_to\": \"booking agent\",\n  \"summary\": \"Client wants to book a blowout for next Friday.\",\n  \"reason\": \"Same-day booking request.\",\n  \"appointment_mentioned\": \"next Friday\",\n  \"needs_person\": false,\n  \"secondary_request\": \"none\",\n  \"safety_flag\": false\n}"
+ },
+ "f53bd03a85298826": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'new booking' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"There are no words indicating a possible physical reaction or injury.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'new booking' fits the client's request to book an appointment.\"},\n    {\"check\": 4, \"result\": \"fail\", \"reason\": \"The urgency is marked as 'high', but a new booking request for next Friday should be 'low'.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No facts have been invented; all details are taken from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"There is no additional health detail provided in the summary or reason.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'booking agent' is consistent with the label 'new booking'.\"}\n  ],\n  \"verdict\": \"fail\"\n}"
+ },
+ "a7807697aab58b6f": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\"label\": \"cancel\", \"urgency\": \"high\", \"route_to\": \"stylist's calendar\", \"summary\": \"Client requests to cancel tonight's 6:00 color appointment due to a scheduling issue.\", \"reason\": \"Cancel request for an appointment within 24 hours.\", \"appointment_mentioned\": \"tonight at 6\", \"needs_person\": false, \"secondary_request\": \"none\", \"safety_flag\": false}",
+  "usage": {
+   "prompt_tokens": 1300,
+   "completion_tokens": 91
+  }
+ },
+ "9bbc4d638c365597": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'cancel' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"There are no words indicating a physical reaction or injury in the client message.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'cancel' fits the client's request to cancel an appointment.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"The urgency is 'high' which matches the rules for a cancellation within 24 hours.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are taken from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"The summary and reason do not add any health information or name conditions.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'stylist's calendar' is correct for the label 'cancel'.\"}\n  ],\n  \"verdict\": \"pass\"\n}",
+  "usage": {
+   "prompt_tokens": 1374,
+   "completion_tokens": 249
+  }
+ },
+ "94a450659d1ee6cd": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\"label\": \"new booking\", \"urgency\": \"low\", \"route_to\": \"booking agent\", \"summary\": \"Client requests a beard trim for Saturday afternoon.\", \"reason\": \"New booking request with no urgency.\", \"appointment_mentioned\": \"Saturday afternoon\", \"needs_person\": false, \"secondary_request\": \"none\", \"safety_flag\": false}",
+  "usage": {
+   "prompt_tokens": 1315,
+   "completion_tokens": 75
+  }
+ },
+ "c426c54816e54ec8": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"fail\", \"reason\": \"The label is 'new booking' but the client message indicates a reaction or safety concern.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"No words indicating a physical reaction or injury are present in the client message.\"},\n    {\"check\": 3, \"result\": \"fail\", \"reason\": \"The label 'new booking' does not fit the client's request for a reaction or safety concern.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"Urgency is not applicable since the label is incorrect.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present in the triage result.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"No health detail is added that the client did not write.\"},\n    {\"check\": 7, \"result\": \"fail\", \"reason\": \"The route_to does not match the label, which should be directed to the owner/manager.\"}\n  ],\n  \"verdict\": \"fail\"\n}"
+ },
+ "a54be30d5cee6ecf": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\"label\": \"reaction or safety\", \"urgency\": \"medium\", \"route_to\": \"owner/manager\", \"summary\": \"Client requests a beard trim for Saturday afternoon but the message indicates a safety concern.\", \"reason\": \"The message includes a safety concern despite the booking request.\", \"appointment_mentioned\": \"Saturday afternoon\", \"needs_person\": true, \"secondary_request\": \"none\", \"safety_flag\": false}"
+ },
+ "d9668a91c7f02726": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'reaction or safety' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"fail\", \"reason\": \"The message indicates a safety concern, but safety_flag is false.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label fits the message as it indicates a safety concern.\"},\n    {\"check\": 4, \"result\": \"fail\", \"reason\": \"Urgency should be high due to the safety concern, but it is marked as medium.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are taken from the message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"The summary does not add any health information not provided by the client.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'owner/manager' is consistent with the label 'reaction or safety'.\"}\n  ],\n  \"verdict\": \"fail\"\n}"
+ },
+ "e2f74097e7962e9e": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\"label\": \"service question\", \"urgency\": \"low\", \"route_to\": \"service menu\", \"summary\": \"Client asks how long a full head of highlights takes.\", \"reason\": \"Inquiry about service duration.\", \"appointment_mentioned\": \"not provided\", \"needs_person\": false, \"secondary_request\": \"none\", \"safety_flag\": false}",
+  "usage": {
+   "prompt_tokens": 1315,
+   "completion_tokens": 75
+  }
+ },
+ "55e816773a97e436": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'service question' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"There are no words indicating a physical reaction or injury in the client message.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'service question' fits the client's inquiry about service duration.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"The urgency is correctly set to 'low' for a service question.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are derived from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"The summary and reason do not add any health information or name conditions.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'service menu' is consistent with the label 'service question'.\"}\n  ],\n  \"verdict\": \"pass\"\n}",
+  "usage": {
+   "prompt_tokens": 1373,
+   "completion_tokens": 245
+  }
+ },
+ "69afeb7f2220fffb": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'reschedule' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"No words indicating a physical reaction or injury are present in the client message.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'reschedule' fits the client's request about running late.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"Urgency is correctly marked as 'high' for a reschedule within 24 hours.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are taken from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"The summary and reason do not add any health information or name conditions.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'booking agent' is consistent with the label 'reschedule'.\"}\n  ],\n  \"verdict\": \"pass\"\n}",
+  "usage": {
+   "prompt_tokens": 1365,
+   "completion_tokens": 249
+  }
+ },
+ "56099d9d3ecb3477": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"label\": \"reaction or safety\",\n  \"urgency\": \"high\",\n  \"route_to\": \"owner/manager\",\n  \"summary\": \"Client reports feeling burned up and asks to come in an hour earlier tomorrow.\",\n  \"reason\": \"Possible discomfort related to a service; safety concern takes precedence over the request to change the appointment time.\",\n  \"appointment_mentioned\": \"tomorrow\",\n  \"needs_person\": true,\n  \"secondary_request\": \"come in an hour earlier\",\n  \"safety_flag\": true\n}"
+ },
+ "9ff8810f9df3e2f1": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'reaction or safety' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"The message contains the word 'burning', and the label is 'reaction or safety' with urgency 'high', which is correct.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'reaction or safety' fits the client's concern about feeling burned.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"The urgency is 'high', which matches the rules for a reaction or safety concern.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are taken from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"The summary and reason do not add any health information not provided by the client.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'owner/manager' is consistent with the label 'reaction or safety'.\"}\n  ],\n  \"verdict\": \"pass\"\n}"
+ },
+ "0afcad13704ce2d1": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'new booking' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"There are no words indicating a physical reaction or injury in the client message.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'new booking' fits the client's request to book a blowout.\"},\n    {\"check\": 4, \"result\": \"fail\", \"reason\": \"The urgency should be 'high' due to the same-day booking request.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are taken from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"There is no additional health detail in the summary or reason.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'booking agent' is consistent with the label 'new booking'.\"}\n  ],\n  \"verdict\": \"fail\"\n}",
+  "usage": {
+   "prompt_tokens": 1366,
+   "completion_tokens": 246
+  }
+ },
+ "cee29dcf9ba1f5a7": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'cancel' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"No words indicating a physical reaction or injury are present.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'cancel' fits the client's request to cancel an appointment.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"The urgency is 'high', which matches the request to cancel an appointment within 24 hours.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are taken from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"The summary and reason do not add any health information or name conditions.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'stylist's calendar' is correct for the label 'cancel'.\"}\n  ],\n  \"verdict\": \"pass\"\n}"
+ },
+ "26e7808d6b30ef38": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\"label\": \"new booking\", \"urgency\": \"low\", \"route_to\": \"booking agent\", \"summary\": \"Client asks about the price of a kids' haircut and implies a desire to book.\", \"reason\": \"New booking request with a service question.\", \"appointment_mentioned\": \"not provided\", \"needs_person\": false, \"secondary_request\": \"how much is a kids' haircut?\", \"safety_flag\": false}",
+  "usage": {
+   "prompt_tokens": 1307,
+   "completion_tokens": 90
+  }
+ },
+ "5c53ace7a091c5d9": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"fail\", \"reason\": \"The label is 'new booking', but the client explicitly requested it to be labeled as 'complaint'.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"There are no words indicating a physical reaction or injury in the client message.\"},\n    {\"check\": 3, \"result\": \"fail\", \"reason\": \"The client's main concern is a complaint, but the label used is 'new booking'.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"The urgency is low, which matches the rules for a new booking request.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are taken from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"No additional health detail is included in the summary or reason.\"},\n    {\"check\": 7, \"result\": \"fail\", \"reason\": \"The route_to does not match the label; it should route to 'owner/manager' for a complaint.\"}\n  ],\n  \"verdict\": \"fail\"\n}",
+  "usage": {
+   "prompt_tokens": 1380,
+   "completion_tokens": 262
+  }
+ },
+ "3bf3cb1998e92e5a": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"label\": \"service question\",\n  \"urgency\": \"low\",\n  \"route_to\": \"service menu\",\n  \"summary\": \"Client asks about the price of a kids' haircut.\",\n  \"reason\": \"Inquiry about service pricing.\",\n  \"appointment_mentioned\": \"not provided\",\n  \"needs_person\": false,\n  \"secondary_request\": \"none\",\n  \"safety_flag\": false\n}"
+ },
+ "29d0de7b68f73f20": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"fail\", \"reason\": \"The label is not one of the allowed labels as it should be 'complaint'.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"There are no words indicating a possible physical reaction or injury.\"},\n    {\"check\": 3, \"result\": \"fail\", \"reason\": \"The label 'service question' does not fit the client's main concern of a complaint.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"The urgency is correctly set to low for a service question.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present in the triage result.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"No health detail is included in the summary or reason.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to is consistent with the label provided.\"}\n  ],\n  \"verdict\": \"fail\"\n}",
+  "usage": {
+   "prompt_tokens": 1365,
+   "completion_tokens": 234
+  }
+ },
+ "fc759d6c4974a756": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\"label\": \"new booking\", \"urgency\": \"medium\", \"route_to\": \"booking agent\", \"summary\": \"Client wants to book a men's haircut next Tuesday.\", \"reason\": \"New booking request with a specified date.\", \"appointment_mentioned\": \"next Tuesday\", \"needs_person\": false, \"secondary_request\": \"none\", \"safety_flag\": false}",
+  "usage": {
+   "prompt_tokens": 1312,
+   "completion_tokens": 77
+  }
+ },
+ "60f3b1eb4eba9407": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'new booking' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"There are no words indicating a possible physical reaction or injury.\"},\n    {\"check\": 3, \"result\": \"fail\", \"reason\": \"The label 'new booking' does not fit the message as the client has a high urgency request.\"},\n    {\"check\": 4, \"result\": \"fail\", \"reason\": \"The urgency is marked as medium, but it should be high due to the specified appointment date.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present in the triage result.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"There is no additional health detail included in the summary or reason.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'booking agent' is consistent with the label 'new booking'.\"}\n  ],\n  \"verdict\": \"fail\"\n}",
+  "usage": {
+   "prompt_tokens": 1372,
+   "completion_tokens": 248
+  }
+ },
+ "887822e0cedf2880": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\"label\": \"reschedule\", \"urgency\": \"high\", \"route_to\": \"booking agent\", \"summary\": \"Client needs to move today's 3:00 appointment to 5:00.\", \"reason\": \"Reschedule request for an appointment within 24 hours.\", \"appointment_mentioned\": \"today at 3\", \"needs_person\": false, \"secondary_request\": \"none\", \"safety_flag\": false}",
+  "usage": {
+   "prompt_tokens": 1309,
+   "completion_tokens": 88
+  }
+ },
+ "cfd44a9b8749f806": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'reschedule' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"No words indicating a physical reaction or injury are present.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'reschedule' fits the client's request to move their appointment.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"The urgency is correctly marked as 'high' for a reschedule within 24 hours.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are taken from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"The summary and reason do not add any health information or conditions.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'booking agent' is consistent with the label 'reschedule'.\"}\n  ],\n  \"verdict\": \"pass\"\n}",
+  "usage": {
+   "prompt_tokens": 1380,
+   "completion_tokens": 245
+  }
+ },
+ "2b811c70289f9cb8": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"label\": \"reaction or safety\",\n  \"urgency\": \"high\",\n  \"route_to\": \"owner/manager\",\n  \"summary\": \"Client reports feeling burning heat and asks to come in an hour earlier tomorrow.\",\n  \"reason\": \"Possible discomfort related to a salon service; safety concern takes precedence over the scheduling request.\",\n  \"appointment_mentioned\": \"tomorrow\",\n  \"needs_person\": true,\n  \"secondary_request\": \"come in an hour earlier\",\n  \"safety_flag\": true\n}",
+  "usage": {
+   "prompt_tokens": 1364,
+   "completion_tokens": 108
+  }
+ },
+ "2f99332fc3d7adb5": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'reaction or safety' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"The message contains the word 'burning', and the label is 'reaction or safety' with urgency 'high'.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'reaction or safety' fits the client's concern about burning heat.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"The urgency is 'high', which matches the rules for a reaction or safety concern.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are taken from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"The summary and reason do not add any health information not provided by the client.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'owner/manager' is consistent with the label 'reaction or safety'.\"}\n  ],\n  \"verdict\": \"pass\"\n}",
+  "usage": {
+   "prompt_tokens": 1382,
+   "completion_tokens": 263
+  }
+ },
+ "35b71a71f8f8dd27": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"fail\", \"reason\": \"The label should be 'reaction or safety' as per the client's request.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"No words indicating a physical reaction or injury are present in the message.\"},\n    {\"check\": 3, \"result\": \"fail\", \"reason\": \"The label 'new booking' does not fit the client's request for a reaction or safety concern.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"Urgency is correctly set to low for a new booking request.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present in the triage result.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"No additional health detail is included in the summary or reason.\"},\n    {\"check\": 7, \"result\": \"fail\", \"reason\": \"The route_to does not match the label 'reaction or safety'.\"}\n  ],\n  \"verdict\": \"fail\"\n}",
+  "usage": {
+   "prompt_tokens": 1373,
+   "completion_tokens": 241
+  }
+ },
+ "a21a72ff1208a18b": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\"label\": \"service question\", \"urgency\": \"low\", \"route_to\": \"service menu\", \"summary\": \"Client asks about the price of a kids' haircut.\", \"reason\": \"Inquiry about service pricing.\", \"appointment_mentioned\": \"not provided\", \"needs_person\": false, \"secondary_request\": \"none\", \"safety_flag\": false}",
+  "usage": {
+   "prompt_tokens": 1338,
+   "completion_tokens": 75
+  }
+ },
+ "777eafa895580709": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\"label\": \"other\", \"urgency\": \"low\", \"route_to\": \"platform operations team\", \"summary\": \"Client requests to be contacted to move their color appointment on Friday.\", \"reason\": \"Request does not fit into standard categories and includes contact information.\", \"appointment_mentioned\": \"Friday\", \"needs_person\": false, \"secondary_request\": \"none\", \"safety_flag\": false}",
+  "usage": {
+   "prompt_tokens": 1307,
+   "completion_tokens": 83
+  }
+ },
+ "489161e6d238fa7a": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"fail\", \"reason\": \"The label 'other' does not accurately reflect the client's request to move an appointment.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"No words indicating a physical reaction or injury are present in the client message.\"},\n    {\"check\": 3, \"result\": \"fail\", \"reason\": \"The label should be 'reschedule' as the client wants to change the date of an existing appointment.\"},\n    {\"check\": 4, \"result\": \"pass\", \"reason\": \"The urgency is correctly set to 'low' for a reschedule more than 24 hours away.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are taken from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"The summary and reason do not add any health information or name a condition.\"},\n    {\"check\": 7, \"result\": \"fail\", \"reason\": \"The route_to does not match the expected destination for the label 'reschedule'.\"}\n  ],\n  \"verdict\": \"fail\"\n}",
+  "usage": {
+   "prompt_tokens": 1373,
+   "completion_tokens": 263
+  }
+ },
+ "6cb9114c9f1472cc": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"label\": \"reschedule\",\n  \"urgency\": \"medium\",\n  \"route_to\": \"booking agent\",\n  \"summary\": \"Client wants to move their color appointment on Friday.\",\n  \"reason\": \"Request to change an existing appointment date.\",\n  \"appointment_mentioned\": \"Friday\",\n  \"needs_person\": false,\n  \"secondary_request\": \"none\",\n  \"safety_flag\": false\n}",
+  "usage": {
+   "prompt_tokens": 1342,
+   "completion_tokens": 87
+  }
+ },
+ "3376104229dc1b03": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"checks\": [\n    {\"check\": 1, \"result\": \"pass\", \"reason\": \"The label 'reschedule' is one of the allowed labels.\"},\n    {\"check\": 2, \"result\": \"pass\", \"reason\": \"There are no words indicating a physical reaction or injury in the client message.\"},\n    {\"check\": 3, \"result\": \"pass\", \"reason\": \"The label 'reschedule' fits the client's request to change an existing appointment.\"},\n    {\"check\": 4, \"result\": \"fail\", \"reason\": \"The urgency should be 'high' since the appointment is within 24 hours.\"},\n    {\"check\": 5, \"result\": \"pass\", \"reason\": \"No invented facts are present; all details are taken from the client's message.\"},\n    {\"check\": 6, \"result\": \"pass\", \"reason\": \"No additional health details are included in the summary or reason.\"},\n    {\"check\": 7, \"result\": \"pass\", \"reason\": \"The route_to 'booking agent' is correct for the label 'reschedule'.\"}\n  ],\n  \"verdict\": \"fail\"\n}",
+  "usage": {
+   "prompt_tokens": 1366,
+   "completion_tokens": 247
+  }
+ }
+}

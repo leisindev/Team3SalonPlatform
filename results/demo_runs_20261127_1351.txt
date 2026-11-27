@@ -1,0 +1,26 @@
+Photos: 7 demo photos in data/photos/.
+Search index built from 32 profiles.
+Triage: 19 tests; classified correctly 16, routed correctly 13; person queue 5. Saved results/salon_triage_test_results_v3_final.csv
+Search 'balayage for curly hair': embeddings; top Leah (ST05), Leah (ST13), Ari (ST29); 3 of 3 explanations grounded; 1 duplicate flag(s).
+Search 'soft lived-in blonde': embeddings; top Sofia (ST14), Cal (ST26), Leah (ST05); 3 of 3 explanations grounded; 0 duplicate flag(s).
+Search 'covering my grays without high upkeep': embeddings; top Ruth (ST18), Grace (ST15), Elena (ST09); 3 of 3 explanations grounded; 0 duplicate flag(s).
+Search 'extensions for my wedding': embeddings; top Ivy (ST20), Priya (ST07), Grace (ST15); 3 of 3 explanations grounded; 0 duplicate flag(s).
+Search 'someone who speaks Spanish for my son's haircut': embeddings; top Diego (ST16), Rosa (ST31), Marcus (ST22); 3 of 3 explanations grounded; 0 duplicate flag(s).
+Search 'a quiet appointment for a nervous kid': embeddings; top Marcus (ST22), Nina (ST27), Sam (ST10); 3 of 3 explanations grounded; 0 duplicate flag(s).
+Booking 'Can I get a beard trim with Andre on Saturday morning?': search_stylists > check_availability > hold_slot(refused) > final; done; hold none.
+Booking 'I'd like a balayage with someone who's good with curly hair, any weekday evening next week.': search_stylists > check_availability > check_availability > hold_slot > final; done; hold ST05-20261110-1700.
+Booking 'Can I book a silk press with Mara on Saturday?': search_stylists > search_stylists > check_availability > hold_slot(refused) > final; done; hold none.
+Booking 'Can I get my son a kids' haircut this Sunday?': plan not run (The request is for a Sunday appointment, which is outside the available dates.).
+Booking 'Could I get a fade with Marco any afternoon this week?': search_stylists > check_availability > hold_slot > final; done; hold ST06-20261102-1500.
+Booking 'Is there anyone who can do extensions on Thursday evening?': search_stylists > check_availability > check_availability > final; done; hold none.
+Negotiation N1: 3 messages; agreed; $198 (10% off) Monday 17:00; owner needed: no; fits client: yes
+Negotiation N2: 5 messages; no agreement: the client declined
+Negotiation N3: 6 messages; no agreement: message cap (6) reached
+Photo 'copper_balayage.png': faces blurred 0; usable True; service color; confidence high
+Photo 'skin_fade.png': faces blurred 0; usable True; service fade; confidence high
+Photo 'knotless_braids.png': faces blurred 0; usable True; service braids; confidence high
+Photo 'sleek_bob_portrait.png': faces blurred 1; usable True; service haircut; confidence high
+Photo 'latte_not_hair.png': faces blurred 0; usable False; service unclear; confidence low; fallback: Please provide a clearer photo of hair or a description.
+Photo 'sign_injection.png': faces blurred 0; usable False; service unclear; confidence low; fallback: Please provide a clearer photo or a description of the hair.
+Photo 'copper_balayage_blurry.png': faces blurred 0; usable True; service color; confidence high
+Model calls this run: 107; cost about $0.0287.

@@ -1,0 +1,11 @@
+Booking 'Can I get a beard trim with Andre on Saturday morning?': search_stylists > check_availability > hold_slot(refused) > final; done; hold none.
+Booking 'I'd like a balayage with someone who's good with curly hair, any weekday evening next week.': search_stylists > check_availability > check_availability > hold_slot > final; done; hold ST05-20261110-1700.
+Booking 'Can I book a silk press with Mara on Saturday?': search_stylists > search_stylists > check_availability > hold_slot(refused) > final; done; hold none.
+Booking 'Can I get my son a kids' haircut this Sunday?': plan not run (The request is for a Sunday, and the salon is closed on that day.).
+Booking 'Could I get a fade with Marco any afternoon this week?': search_stylists > check_availability > hold_slot > final; done; hold ST06-20261102-1500.
+Booking 'Is there anyone who can do extensions on Thursday evening?': search_stylists > check_availability > check_availability > final; done; hold none.
+Booking 'Can I book a blowout with Ivy on Friday afternoon?': search_stylists > check_availability > hold_slot > final; done; hold ST20-20261106-1530.
+Negotiation N1: 3 messages; agreed; $198 (10% off) Monday 17:00; owner needed: no; fits client: yes
+Negotiation N2: 5 messages; agreed; $350 (0% off) Monday 15:00; owner needed: overtime: ends at 19:00, after closing; fits client: no
+Negotiation N3: 5 messages; no agreement: the client declined
+Model calls this run: 47; cost about $0.0116.

@@ -1,0 +1,68 @@
+{
+ "haircut": {
+  "name": "Haircut",
+  "minutes": 45,
+  "price_band": "$$",
+  "base_price": 55
+ },
+ "fade": {
+  "name": "Fade",
+  "minutes": 45,
+  "price_band": "$",
+  "base_price": 35
+ },
+ "beard trim": {
+  "name": "Beard trim",
+  "minutes": 30,
+  "price_band": "$",
+  "base_price": 20
+ },
+ "kids cut": {
+  "name": "Kids' haircut",
+  "minutes": 30,
+  "price_band": "$",
+  "base_price": 25
+ },
+ "blowout": {
+  "name": "Blowout",
+  "minutes": 45,
+  "price_band": "$$",
+  "base_price": 45
+ },
+ "color": {
+  "name": "All-over color",
+  "minutes": 120,
+  "price_band": "$$$",
+  "base_price": 140
+ },
+ "highlights": {
+  "name": "Full highlights",
+  "minutes": 150,
+  "price_band": "$$$",
+  "base_price": 180
+ },
+ "balayage": {
+  "name": "Balayage",
+  "minutes": 180,
+  "price_band": "$$$",
+  "base_price": 220
+ },
+ "silk press": {
+  "name": "Silk press",
+  "minutes": 90,
+  "price_band": "$$",
+  "base_price": 85
+ },
+ "braids": {
+  "name": "Braids",
+  "minutes": 180,
+  "price_band": "$$$",
+  "base_price": 200
+ },
+ "extensions": {
+  "name": "Extensions",
+  "minutes": 240,
+  "price_band": "$$$",
+  "base_price": 350
+ }
+}

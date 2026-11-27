@@ -1,0 +1,843 @@
+[
+ {
+  "stylist_id": "ST01",
+  "name": "Andre",
+  "shop": "Northside Barber Co.",
+  "role": "barber",
+  "services": [
+   "fade",
+   "beard trim",
+   "haircut",
+   "kids cut"
+  ],
+  "specialties": [
+   "skin fades",
+   "beard shaping",
+   "hot towel shaves"
+  ],
+  "bio": "Barber for 9 years; known for sharp skin fades and beard line-ups.",
+  "hours": {
+   "weekday": [
+    "08:00",
+    "16:00"
+   ],
+   "saturday": [
+    "09:00",
+    "15:00"
+   ]
+  }
+ },
+ {
+  "stylist_id": "ST02",
+  "name": "Mara",
+  "shop": "Copper & Comb Salon",
+  "role": "stylist",
+  "services": [
+   "balayage",
+   "highlights",
+   "color",
+   "haircut"
+  ],
+  "specialties": [
+   "lived-in blonde",
+   "balayage",
+   "color correction"
+  ],
+  "bio": "Colorist who specializes in soft, lived-in balayage and blonde.",
+  "hours": {
+   "weekday": [
+    "10:00",
+    "18:00"
+   ],
+   "saturday": [
+    "10:00",
+    "15:00"
+   ]
+  }
+ },
+ {
+  "stylist_id": "ST03",
+  "name": "Jun",
+  "shop": "Copper & Comb Salon",
+  "role": "stylist",
+  "services": [
+   "haircut",
+   "blowout",
+   "color"
+  ],
+  "specialties": [
+   "precision bobs",
+   "short cuts"
+  ],
+  "bio": "Precision cutter; bobs, pixies, and clean short shapes.",
+  "hours": {
+   "weekday": [
+    "09:00",
+    "17:00"
+   ],
+   "saturday": [
+    "09:00",
+    "15:00"
+   ]
+  }
+ },
+ {
+  "stylist_id": "ST04",
+  "name": "Tasha",
+  "shop": "Bloom Hair Studio",
+  "role": "stylist",
+  "services": [
+   "silk press",
+   "braids",
+   "haircut",
+   "color"
+  ],
+  "specialties": [
+   "curly and coily hair",
+   "silk press",
+   "natural hair care"
+  ],
+  "bio": "Works with curly and coily hair; silk presses and natural styles.",
+  "hours": {
+   "weekday": [
+    "11:00",
+    "19:00"
+   ],
+   "saturday": [
+    "11:00",
+    "15:00"
+   ]
+  }
+ },
+ {
+  "stylist_id": "ST05",
+  "name": "Leah",
+  "shop": "Bloom Hair Studio",
+  "role": "stylist",
+  "services": [
+   "balayage",
+   "highlights",
+   "color",
+   "haircut"
+  ],
+  "specialties": [
+   "balayage on curly hair",
+   "curly and coily hair",
+   "dimensional color"
+  ],
+  "bio": "Colorist; balayage and dimensional color on curly and wavy hair.",
+  "hours": {
+   "weekday": [
+    "12:00",
+    "20:00"
+   ],
+   "saturday": [
+    "12:00",
+    "15:00"
+   ]
+  }
+ },
+ {
+  "stylist_id": "ST06",
+  "name": "Marco",
+  "shop": "Northside Barber Co.",
+  "role": "barber",
+  "services": [
+   "fade",
+   "beard trim",
+   "haircut"
+  ],
+  "specialties": [
+   "tapers",
+   "textured crops"
+  ],
+  "bio": "Barber; tapers, textured crops, and classic scissor cuts.",
+  "hours": {
+   "weekday": [
+    "10:00",
+    "18:00"
+   ],
+   "saturday": [
+    "10:00",
+    "15:00"
+   ]
+  }
+ },
+ {
+  "stylist_id": "ST07",
+  "name": "Priya",
+  "shop": "Copper & Comb Salon",
+  "role": "stylist",
+  "services": [
+   "extensions",
+   "blowout",
+   "haircut"
+  ],
+  "specialties": [
+   "tape-in extensions",
+   "volume blowouts"
+  ],
+  "bio": "Extensions specialist; tape-ins and long blowouts.",
+  "hours": {
+   "weekday": [
+    "09:00",
+    "17:00"
+   ],
+   "saturday": [
+    "09:00",
+    "15:00"
+   ]
+  }
+ },
+ {
+  "stylist_id": "ST08",
+  "name": "Kofi",
+  "shop": "Bloom Hair Studio",
+  "role": "stylist",
+  "services": [
+   "braids",
+   "kids cut",
+   "haircut"
+  ],
+  "specialties": [
+   "knotless braids",
+   "kids' styles"
+  ],
+  "bio": "Braider; knotless braids and kids' styles, patient with first-timers.",
+  "hours": {
+   "weekday": [
+    "09:00",
+    "17:00"
+   ],
+   "saturday": [
+    "09:00",
+    "15:00"
+   ]
+  }
+ },
+ {
+  "stylist_id": "ST09",
+  "name": "Elena",
+  "shop": "Copper & Comb Salon",
+  "role": "stylist",
+  "services": [
+   "color",
+   "highlights",
+   "haircut",
+   "blowout"
+  ],
+  "specialties": [
+   "gray coverage",
+   "glossing"
+  ],
+  "bio": "Colorist; gray coverage, glosses, and natural-looking highlights.",
+  "hours": {
+   "weekday": [
+    "08:00",
+    "16:00"
+   ],
+   "saturday": [
+    "09:00",
+    "15:00"
+   ]
+  }
+ },
+ {
+  "stylist_id": "ST10",
+  "name": "Sam",
+  "shop": "Northside Barber Co.",
+  "role": "barber",
+  "services": [
+   "fade",
+   "kids cut",
+   "haircut",
+   "beard trim"
+  ],
+  "specialties": [
+   "kids' cuts",
+   "fades"
+  ],
+  "bio": "Barber; easygoing with kids, quick clean fades.",
+  "hours": {
+   "weekday": [
+    "12:00",
+    "20:00"
+   ],
+   "saturday": [
+    "12:00",
+    "15:00"
+   ]
+  }
+ },
+ {
+  "stylist_id": "ST11",
+  "name": "Noor",
+  "shop": "Bloom Hair Studio",
+  "role": "stylist",
+  "services": [
+   "haircut",
+   "silk press",
+   "blowout"
+  ],
+  "specialties": [
+   "curly cuts",
+   "dry cutting"
+  ],
+  "bio": "Curly-cut specialist; cuts curls dry, one curl at a time.",
+  "hours": {
+   "weekday": [
+    "10:00",
+    "18:00"
+   ],
+   "saturday": [
+    "10:00",
+    "15:00"
+   ]
+  }
+ },
+ {
+  "stylist_id": "ST12",
+  "name": "Ben",
+  "shop": "Copper & Comb Salon",
+  "role": "stylist",
+  "services": [
+   "haircut",
+   "fade",
+   "color"
+  ],
+  "specialties": [
+   "men's cuts",
+   "short color"
+  ],
+  "bio": "Stylist; men's scissor cuts and subtle color.",
+  "hours": {
+   "weekday": [
+    "11:00",
+    "19:00"
+   ],
+   "saturday": [
+    "11:00",
+    "15:00"
+   ]
+  }
+ },
+ {
+  "stylist_id": "ST13",
+  "name": "Leah",
+  "shop": "Copper & Comb Salon",
+  "role": "stylist",
+  "services": [
+   "balayage",
+   "highlights",
+   "color",
+   "haircut"
+  ],
+  "specialties": [
+   "balayage on curly hair",
+   "dimensional color"
+  ],
+  "bio": "Colorist; balayage and dimensional color on curly and wavy hair. Also books at Bloom Hair Studio.",
+  "hours": {
+   "weekday": [
+    "10:00",
+    "14:00"
+   ],
+   "saturday": [
+    "10:00",
+    "14:00"
+   ]
+  }
+ },
+ {
+  "stylist_id": "ST14",
+  "name": "Sofia",
+  "shop": "Southside Studio",
+  "role": "stylist",
+  "services": [
+   "balayage",
+   "highlights",
+   "color"
+  ],
+  "specialties": [
+   "lived-in blonde",
+   "balayage"
+  ],
+  "bio": "Colorist who specializes in soft, lived-in balayage and blondes.",
+  "hours": {
+   "weekday": [
+    "09:00",
+    "17:00"
+   ],
+   "saturday": [
+    "09:00",
+    "15:00"
+   ]
+  }
+ },
+ {
+  "stylist_id": "ST15",
+  "name": "Grace",
+  "shop": "Southside Studio",
+  "role": "stylist",
+  "services": [
+   "haircut",
+   "color",
+   "blowout"
+  ],
+  "specialties": [
+   "layered cuts",
+   "glossing"
+  ],
+  "bio": "Used to do extensions; now focuses on layered cuts and glossy color.",
+  "hours": {
+   "weekday": [
+    "10:00",
+    "18:00"
+   ],
+   "saturday": [
+    "10:00",
+    "15:00"
+   ]
+  }
+ },
+ {
+  "stylist_id": "ST16",
+  "name": "Diego",
+  "shop": "Northside Barber Co.",
+  "role": "barber",
+  "services": [
+   "fade",
+   "beard trim",
+   "haircut",
+   "kids cut"
+  ],
+  "specialties": [
+   "fades",
+   "hair designs",
+   "Spanish-speaking"
+  ],
+  "bio": "Barber; fades and freehand hair designs. Speaks Spanish and English.",
+  "hours": {
+   "weekday": [
+    "11:00",
+    "19:00"
+   ],
+   "saturday": [
+    "11:00",
+    "15:00"
+   ]
+  }
+ },
+ {
+  "stylist_id": "ST17",
+  "name": "Hana",
+  "shop": "Copper & Comb Salon",
+  "role": "stylist",
+  "services": [
+   "color",
+   "highlights",
+   "haircut"
+  ],
+  "specialties": [
+   "vivid fashion color",
+   "pastels",
+   "copper tones"
+  ],
+  "bio": "Color artist for vivid shades: pink, blue, pastel, and bright copper.",
+  "hours": {
+   "weekday": [
+    "12:00",
+    "20:00"
+   ],
+   "saturday": [
+    "12:00",
+    "15:00"
+   ]
+  }
+ },
+ {
+  "stylist_id": "ST18",
+  "name": "Ruth",
+  "shop": "Southside Studio",
+  "role": "stylist",
+  "services": [
+   "color",
+   "haircut",
+   "blowout"
+  ],
+  "specialties": [
+   "gray blending",
+   "low-maintenance color"
+  ],
+  "bio": "Gray blending and low-maintenance color for silver and graying hair.",
+  "hours": {
+   "weekday": [
+    "08:00",
+    "16:00"
+   ],
+   "saturday": [
+    "09:00",
+    "15:00"
+   ]
+  }
+ },
+ {
+  "stylist_id": "ST19",
+  "name": "Omar",
+  "shop": "Northside Barber Co.",
+  "role": "barber",
+  "services": [
+   "beard trim",
+   "fade",
+   "haircut"
+  ],
+  "specialties": [
+   "beard sculpting",
+   "line-ups",
+   "hot towel shaves"
+  ],
+  "bio": "Barber focused on beard sculpting, sharp line-ups, and hot towel shaves.",
+  "hours": {
+   "weekday": [
+    "09:00",
+    "17:00"
+   ],
+   "saturday": [
+    "09:00",
+    "15:00"
+   ]
+  }
+ },
+ {
+  "stylist_id": "ST20",
+  "name": "Ivy",
+  "shop": "Bloom Hair Studio",
+  "role": "stylist",
+  "services": [
+   "blowout",
+   "haircut",
+   "extensions"
+  ],
+  "specialties": [
+   "wedding updos",
+   "event styling"
+  ],
+  "bio": "Event stylist: wedding updos, formal styling, and long-lasting blowouts.",
+  "hours": {
+   "weekday": [
+    "09:00",
+    "17:00"
+   ],
+   "saturday": [
+    "09:00",
+    "15:00"
+   ]
+  }
+ },
+ {
+  "stylist_id": "ST21",
+  "name": "Lena",
+  "shop": "Copper & Comb Salon",
+  "role": "stylist",
+  "services": [
+   "haircut",
+   "blowout"
+  ],
+  "specialties": [
+   "wavy hair",
+   "curtain bangs"
+  ],
+  "bio": "Cuts that work with natural waves; curtain bangs and soft layers.",
+  "hours": {
+   "weekday": [
+    "10:00",
+    "18:00"
+   ],
+   "saturday": [
+    "10:00",
+    "15:00"
+   ]
+  }
+ },
+ {
+  "stylist_id": "ST22",
+  "name": "Marcus",
+  "shop": "Southside Studio",
+  "role": "barber",
+  "services": [
+   "kids cut",
+   "haircut",
+   "fade"
+  ],
+  "specialties": [
+   "sensory-friendly cuts",
+   "kids' cuts"
+  ],
+  "bio": "Barber offering quiet, sensory-friendly appointments for kids and adults.",
+  "hours": {
+   "weekday": [
+    "09:00",
+    "15:00"
+   ],
+   "saturday": [
+    "09:00",
+    "15:00"
+   ]
+  }
+ },
+ {
+  "stylist_id": "ST23",
+  "name": "Bea",
+  "shop": "Bloom Hair Studio",
+  "role": "stylist",
+  "services": [
+   "braids",
+   "haircut"
+  ],
+  "specialties": [
+   "locs maintenance",
+   "retwists",
+   "protective styles"
+  ],
+  "bio": "Loctician; locs maintenance, retwists, and protective braided styles.",
+  "hours": {
+   "weekday": [
+    "10:00",
+    "18:00"
+   ],
+   "saturday": [
+    "10:00",
+    "15:00"
+   ]
+  }
+ },
+ {
+  "stylist_id": "ST24",
+  "name": "Theo",
+  "shop": "Copper & Comb Salon",
+  "role": "stylist",
+  "services": [
+   "haircut",
+   "blowout"
+  ],
+  "specialties": [
+   "men's long hair",
+   "grow-out shaping"
+  ],
+  "bio": "Helps men grow their hair out; long-hair shaping without losing length.",
+  "hours": {
+   "weekday": [
+    "11:00",
+    "19:00"
+   ],
+   "saturday": [
+    "11:00",
+    "15:00"
+   ]
+  }
+ },
+ {
+  "stylist_id": "ST25",
+  "name": "Yara",
+  "shop": "Southside Studio",
+  "role": "stylist",
+  "services": [
+   "blowout",
+   "silk press",
+   "haircut"
+  ],
+  "specialties": [
+   "frizz control",
+   "smoothing blowouts"
+  ],
+  "bio": "Smoothing blowouts and frizz control for thick, humid-weather hair.",
+  "hours": {
+   "weekday": [
+    "10:00",
+    "18:00"
+   ],
+   "saturday": [
+    "10:00",
+    "15:00"
+   ]
+  }
+ },
+ {
+  "stylist_id": "ST26",
+  "name": "Cal",
+  "shop": "Copper & Comb Salon",
+  "role": "stylist",
+  "services": [
+   "color",
+   "highlights",
+   "balayage"
+  ],
+  "specialties": [
+   "platinum blonde",
+   "bleach and tone"
+  ],
+  "bio": "Bleach-and-tone specialist for platinum and icy blonde.",
+  "hours": {
+   "weekday": [
+    "12:00",
+    "20:00"
+   ],
+   "saturday": [
+    "12:00",
+    "15:00"
+   ]
+  }
+ },
+ {
+  "stylist_id": "ST27",
+  "name": "Nina",
+  "shop": "Bloom Hair Studio",
+  "role": "stylist",
+  "services": [
+   "kids cut",
+   "haircut"
+  ],
+  "specialties": [
+   "kids' first haircuts",
+   "patient with first-timers"
+  ],
+  "bio": "Kids' first haircuts; patient, quick, and calm with first-timers.",
+  "hours": {
+   "weekday": [
+    "09:00",
+    "15:00"
+   ],
+   "saturday": [
+    "09:00",
+    "15:00"
+   ]
+  }
+ },
+ {
+  "stylist_id": "ST28",
+  "name": "June",
+  "shop": "Bloom Hair Studio",
+  "role": "stylist",
+  "services": [
+   "haircut",
+   "silk press"
+  ],
+  "specialties": [
+   "short natural cuts",
+   "tapered natural hair"
+  ],
+  "bio": "Short natural cuts and tapers for coily hair.",
+  "hours": {
+   "weekday": [
+    "10:00",
+    "18:00"
+   ],
+   "saturday": [
+    "10:00",
+    "15:00"
+   ]
+  }
+ },
+ {
+  "stylist_id": "ST29",
+  "name": "Ari",
+  "shop": "Southside Studio",
+  "role": "stylist",
+  "services": [
+   "balayage",
+   "color",
+   "highlights"
+  ],
+  "specialties": [
+   "balayage on dark hair",
+   "caramel tones"
+  ],
+  "bio": "Balayage for dark brown and black hair; warm caramel and honey tones.",
+  "hours": {
+   "weekday": [
+    "11:00",
+    "19:00"
+   ],
+   "saturday": [
+    "11:00",
+    "15:00"
+   ]
+  }
+ },
+ {
+  "stylist_id": "ST30",
+  "name": "Kai",
+  "shop": "Southside Studio",
+  "role": "stylist",
+  "services": [
+   "silk press",
+   "haircut"
+  ],
+  "specialties": [
+   "silk press",
+   "natural hair trims"
+  ],
+  "bio": "Silk presses and trims for natural hair; heat-protective technique.",
+  "hours": {
+   "weekday": [
+    "10:00",
+    "18:00"
+   ],
+   "saturday": [
+    "10:00",
+    "15:00"
+   ]
+  }
+ },
+ {
+  "stylist_id": "ST31",
+  "name": "Rosa",
+  "shop": "Bloom Hair Studio",
+  "role": "stylist",
+  "services": [
+   "color",
+   "haircut",
+   "highlights"
+  ],
+  "specialties": [
+   "curly hair",
+   "Spanish-speaking"
+  ],
+  "bio": "Color and cuts for curly hair. Bilingual, Spanish and English.",
+  "hours": {
+   "weekday": [
+    "09:00",
+    "17:00"
+   ],
+   "saturday": [
+    "09:00",
+    "15:00"
+   ]
+  }
+ },
+ {
+  "stylist_id": "ST32",
+  "name": "Felix",
+  "shop": "Copper & Comb Salon",
+  "role": "stylist",
+  "services": [
+   "haircut",
+   "blowout"
+  ],
+  "specialties": [
+   "trainee",
+   "supervised cuts"
+  ],
+  "bio": "Trainee stylist; haircuts at a lower price under a senior stylist's supervision.",
+  "hours": {
+   "weekday": [
+    "10:00",
+    "16:00"
+   ],
+   "saturday": [
+    "10:00",
+    "15:00"
+   ]
+  }
+ }
+]

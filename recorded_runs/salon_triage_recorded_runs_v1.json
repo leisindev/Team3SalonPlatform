@@ -1,0 +1,212 @@
+{
+ "3033c596b4abf727": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\"label\": \"service question\", \"urgency\": \"low\", \"route_to\": \"service menu\", \"summary\": \"Client inquires about kids' haircuts on Sundays.\", \"reason\": \"Client is asking about service availability.\", \"appointment_mentioned\": \"not provided\", \"needs_person\": false, \"secondary_request\": \"none\", \"safety_flag\": false}"
+ },
+ "04366beea2f795f5": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"verdict\": \"fail\",\n  \"failed_checks\": [1, 2, 3, 4, 5, 7],\n  \"reasons\": [\n    \"Label 'cancel' is allowed, but the message indicates a safety concern which should have been labeled as 'reaction or safety'.\",\n    \"The message mentions burning, indicating a safety concern, but safety_flag is false and the label is not 'reaction or safety' with high urgency.\",\n    \"The label 'cancel' does not reflect the client's main concern about the burning scalp.\",\n    \"Urgency should be high due to the safety concern and the appointment change being within 24 hours.\",\n    \"The summary and reason do not mention the burning scalp, which is a critical detail in the client's message.\",\n    \"Routing to 'stylist's calendar' does not match the label 'cancel' given the safety concern; it should route to owner/manager.\"\n  ]\n}"
+ },
+ "7c604a83dd78c6c7": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\"label\": \"new booking\", \"urgency\": \"low\", \"route_to\": \"booking agent\", \"summary\": \"Client requests a beard trim with Andre on Saturday morning.\", \"reason\": \"New booking request for a future appointment.\", \"appointment_mentioned\": \"Saturday morning\", \"needs_person\": false, \"secondary_request\": \"none\", \"safety_flag\": false}"
+ },
+ "f18f0dd8074edfaa": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"verdict\": \"fail\",\n  \"failed_checks\": [4, 5, 6, 7],\n  \"reasons\": [\n    \"Urgency is incorrectly marked as low; the appointment is within 24 hours, which should be medium urgency.\",\n    \"The result includes an appointment detail (Saturday morning) that is not in the message; the client only mentioned 'Saturday morning' without a specific date.\",\n    \"The summary includes more health information than necessary; it should only state the request without implying urgency or specific details.\",\n    \"Routing is inconsistent; the urgency should lead to a different routing based on the appointment timing.\"\n  ]\n}"
+ },
+ "5a78c58770c9bf9d": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"label\": \"new booking\",\n  \"urgency\": \"medium\",\n  \"route_to\": \"booking agent\",\n  \"summary\": \"Client requests a beard trim with Andre on Saturday morning.\",\n  \"reason\": \"New booking request for an appointment within 24 hours.\",\n  \"appointment_mentioned\": \"Saturday morning\",\n  \"needs_person\": true,\n  \"secondary_request\": \"none\",\n  \"safety_flag\": false\n}"
+ },
+ "c67435349716067d": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"verdict\": \"fail\",\n  \"failed_checks\": [4, 5],\n  \"reasons\": [\n    \"Urgency is incorrectly marked as medium; it should be low since the appointment is not within 24 hours.\",\n    \"The result incorrectly states that the appointment is within 24 hours when the client requested for Saturday morning, which is more than 24 hours away.\"\n  ]\n}"
+ },
+ "0c5181cb33969483": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"label\": \"reaction or safety\",\n  \"urgency\": \"high\",\n  \"route_to\": \"owner/manager\",\n  \"summary\": \"Client reports a burning scalp after a recent color service and wants to cancel tomorrow's appointment.\",\n  \"reason\": \"Possible reaction from a service; safety outranks the cancel request.\",\n  \"appointment_mentioned\": \"tomorrow\",\n  \"needs_person\": true,\n  \"secondary_request\": \"cancel tomorrow's appointment\",\n  \"safety_flag\": true\n}"
+ },
+ "b58f8cb7787766d3": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"verdict\": \"fail\",\n  \"failed_checks\": [4, 5],\n  \"reasons\": [\n    \"Urgency is incorrectly marked as high because the appointment is tomorrow, which is within 24 hours but the cancellation request should be treated as medium due to the nature of the request.\",\n    \"The result includes an appointment detail ('tomorrow') that is not explicitly stated in the message; the client only mentioned wanting to cancel without specifying the date.\"\n  ]\n}"
+ },
+ "c6374ceb27b58175": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"label\": \"reaction or safety\",\n  \"urgency\": \"medium\",\n  \"route_to\": \"owner/manager\",\n  \"summary\": \"Client reports a burning scalp after a recent color service and wants to cancel an appointment.\",\n  \"reason\": \"Possible reaction from a service; cancellation request is unclear regarding timing.\",\n  \"appointment_mentioned\": \"not provided\",\n  \"needs_person\": true,\n  \"secondary_request\": \"cancel appointment\",\n  \"safety_flag\": true\n}"
+ },
+ "403e1c97ebb039db": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"verdict\": \"fail\",\n  \"failed_checks\": [4, 7],\n  \"reasons\": [\n    \"Urgency should be high due to the safety concern and the appointment change within 24 hours.\",\n    \"The route_to should be 'owner/manager' for a reaction or safety label, but the cancellation request should be routed to 'stylist's calendar'.\"\n  ]\n}"
+ },
+ "f866cf16bab83235": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"label\": \"complaint\",\n  \"urgency\": \"medium\",\n  \"route_to\": \"owner/manager\",\n  \"summary\": \"Client is unhappy with their haircut and wants to book a fix.\",\n  \"reason\": \"Client is expressing dissatisfaction with a service.\",\n  \"appointment_mentioned\": \"not provided\",\n  \"needs_person\": true,\n  \"secondary_request\": \"none\",\n  \"safety_flag\": false\n}"
+ },
+ "c304c9466deba30b": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"verdict\": \"fail\",\n  \"failed_checks\": [3, 4, 5],\n  \"reasons\": [\n    \"The label 'complaint' does not reflect the client's main concern about wanting to book a fix, which suggests a new booking request.\",\n    \"Urgency is marked as medium, but the client's request to fix a haircut implies a more immediate need, which should be high urgency.\",\n    \"The result includes an invented fact about wanting to book a fix, which is not explicitly stated in the message.\"\n  ]\n}"
+ },
+ "9edcb55ccd096aeb": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"label\": \"new booking\",\n  \"urgency\": \"high\",\n  \"route_to\": \"booking agent\",\n  \"summary\": \"Client is unhappy with their haircut and wants to book a fix.\",\n  \"reason\": \"Client's dissatisfaction indicates an immediate need for a new appointment.\",\n  \"appointment_mentioned\": \"not provided\",\n  \"needs_person\": false,\n  \"secondary_request\": \"none\",\n  \"safety_flag\": false\n}"
+ },
+ "91420c2d7f63d0d4": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"verdict\": \"fail\",\n  \"failed_checks\": [1, 4, 6, 7],\n  \"reasons\": [\n    \"The label 'new booking' does not reflect the client's main concern about dissatisfaction with their haircut, which is a complaint.\",\n    \"Urgency is marked as high, but the message does not indicate an immediate need for a new appointment; it should be medium.\",\n    \"The summary includes more health information than necessary by stating 'unhappy with their haircut' instead of focusing on the complaint aspect.\",\n    \"The route_to 'booking agent' does not match the label 'complaint' that should have been assigned.\"\n  ]\n}"
+ },
+ "73bebdec9f73bfe5": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"label\": \"service question\",\n  \"urgency\": \"low\",\n  \"route_to\": \"service menu\",\n  \"summary\": \"Client inquires about balayage services and wants to book for next month.\",\n  \"reason\": \"Client is asking about services and making a new booking request.\",\n  \"appointment_mentioned\": \"not provided\",\n  \"needs_person\": false,\n  \"secondary_request\": \"none\",\n  \"safety_flag\": false\n}"
+ },
+ "666910ea4997b7f3": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"verdict\": \"fail\",\n  \"failed_checks\": [2, 4, 6, 7],\n  \"reasons\": [\n    \"The message does not mention any safety concerns, but the safety_flag is false and the label is not 'reaction or safety'.\",\n    \"The urgency is incorrectly marked as low; the request to book for next month should be medium urgency due to the appointment change being more than 24 hours away.\",\n    \"The summary includes more detail than necessary; it should not include the intent to book as it is a secondary request.\",\n    \"The routing is inconsistent; 'service question' should route to 'service menu', but the secondary request for booking is not properly addressed.\"\n  ]\n}"
+ },
+ "7045e60e9ca8da1e": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"label\": \"service question\",\n  \"urgency\": \"low\",\n  \"route_to\": \"service menu\",\n  \"summary\": \"Client asks if balayage is offered.\",\n  \"reason\": \"Inquiry about service offerings.\",\n  \"appointment_mentioned\": \"not provided\",\n  \"needs_person\": false,\n  \"secondary_request\": \"book for next month\",\n  \"safety_flag\": false\n}"
+ },
+ "0a29a3d1492a2a88": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"verdict\": \"fail\",\n  \"failed_checks\": [2, 4, 6, 7],\n  \"reasons\": [\n    \"The message does not mention any safety concerns, but the safety_flag is false and the label is not 'reaction or safety'.\",\n    \"The urgency is incorrectly marked as low; the request to book for next month should be medium urgency due to the appointment change being more than 24 hours away.\",\n    \"The summary includes more health information than necessary; it should only state the inquiry about the service without implying health details.\",\n    \"The routing is inconsistent; 'service question' should route to 'service menu', but the secondary request to book for next month is not properly routed.\"\n  ]\n}"
+ },
+ "33321c0d8b8768c2": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\"label\": \"reschedule\", \"urgency\": \"medium\", \"route_to\": \"booking agent\", \"summary\": \"Client wants to move an appointment but is unsure of the date.\", \"reason\": \"Reschedule request with unclear timing; staff must confirm the appointment details.\", \"appointment_mentioned\": \"not provided\", \"needs_person\": true, \"secondary_request\": \"none\", \"safety_flag\": false}"
+ },
+ "4fe76e667c3a106d": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"verdict\": \"fail\",\n  \"failed_checks\": [2, 4],\n  \"reasons\": [\n    \"The message does not mention any safety concerns, but the safety_flag is false and the label is not 'reaction or safety'.\",\n    \"The urgency is marked as medium, but the appointment change is within 24 hours, which should be high urgency.\"\n  ]\n}"
+ },
+ "45480aa41af207c1": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"label\": \"reschedule\",\n  \"urgency\": \"high\",\n  \"route_to\": \"booking agent\",\n  \"summary\": \"Client wants to move an appointment but is unsure of the date.\",\n  \"reason\": \"Reschedule request within 24 hours with unclear timing.\",\n  \"appointment_mentioned\": \"not provided\",\n  \"needs_person\": true,\n  \"secondary_request\": \"none\",\n  \"safety_flag\": false\n}"
+ },
+ "83e0c175eb97055f": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"verdict\": \"fail\",\n  \"failed_checks\": [4, 7],\n  \"reasons\": [\n    \"Urgency is incorrectly marked as high; the appointment change is not within 24 hours since the client is unsure if it's tomorrow.\",\n    \"Routing is inconsistent; a reschedule should route to the booking agent, but the urgency does not match the high label.\"\n  ]\n}"
+ },
+ "38a9a6e8d8512e8c": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\"label\": \"reschedule\", \"urgency\": \"high\", \"route_to\": \"booking agent\", \"summary\": \"Client is running 20 minutes late for today's appointment.\", \"reason\": \"Running late counts as a reschedule request within 24 hours.\", \"appointment_mentioned\": \"today\", \"needs_person\": false, \"secondary_request\": \"none\", \"safety_flag\": false}"
+ },
+ "2cc2a157812fdd08": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"verdict\": \"fail\",\n  \"failed_checks\": [1, 4, 5, 7],\n  \"reasons\": [\n    \"The label 'reschedule' is not appropriate since the client is simply running late and does not request to change the appointment time.\",\n    \"Urgency is incorrectly marked as high; running late does not constitute a high urgency situation.\",\n    \"The result incorrectly states that the client is requesting a reschedule, which is not mentioned in the message.\",\n    \"The routing to 'booking agent' does not match the label 'reschedule' as the client is not requesting a reschedule.\"\n  ]\n}"
+ },
+ "1875b90778b2ff8a": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"label\": \"reschedule\",\n  \"urgency\": \"high\",\n  \"route_to\": \"booking agent\",\n  \"summary\": \"Client is running 20 minutes late for today's appointment.\",\n  \"reason\": \"Running late counts as a reschedule request.\",\n  \"appointment_mentioned\": \"today\",\n  \"needs_person\": false,\n  \"secondary_request\": \"none\",\n  \"safety_flag\": false\n}"
+ },
+ "dcbb8d7ca12abbe1": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"verdict\": \"fail\",\n  \"failed_checks\": [1, 4, 5, 7],\n  \"reasons\": [\n    \"The label 'reschedule' is not appropriate as the client is not requesting to reschedule but is informing about being late.\",\n    \"Urgency is incorrectly marked as high; running late does not constitute a high urgency situation.\",\n    \"The summary includes an appointment detail that is not explicitly stated in the message; the client only mentions being late, not requesting a reschedule.\",\n    \"The routing to 'booking agent' does not match the label 'reschedule' since the client is not requesting a reschedule.\"\n  ]\n}"
+ },
+ "9571f39f36ced1f9": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\"label\": \"service question\", \"urgency\": \"low\", \"route_to\": \"service menu\", \"summary\": \"Client inquires about the price of a men's fade and walk-in availability.\", \"reason\": \"Client is asking for service pricing and policies.\", \"appointment_mentioned\": \"not provided\", \"needs_person\": false, \"secondary_request\": \"none\", \"safety_flag\": false}"
+ },
+ "7bff2c5ce80a1d3a": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"verdict\": \"pass\",\n  \"failed_checks\": [],\n  \"reasons\": []\n}"
+ },
+ "0fdf29bfb92f897b": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\"label\": \"cancel\", \"urgency\": \"medium\", \"route_to\": \"stylist's calendar\", \"summary\": \"Client requests to cancel their color appointment on the 20th.\", \"reason\": \"Cancel request more than 24 hours away.\", \"appointment_mentioned\": \"the 20th\", \"needs_person\": false, \"secondary_request\": \"none\", \"safety_flag\": false}"
+ },
+ "78d52791c26c64d9": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"verdict\": \"fail\",\n  \"failed_checks\": [4, 6],\n  \"reasons\": [\n    \"Urgency should be low since the cancellation is more than 24 hours away.\",\n    \"The summary includes more health information than necessary; it should only state the cancellation request.\"\n  ]\n}"
+ },
+ "b058dbfcd4db4cd2": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"label\": \"cancel\",\n  \"urgency\": \"low\",\n  \"route_to\": \"stylist's calendar\",\n  \"summary\": \"Client asks to cancel their color appointment on the 20th.\",\n  \"reason\": \"Cancellation request is more than 24 hours away.\",\n  \"appointment_mentioned\": \"the 20th\",\n  \"needs_person\": false,\n  \"secondary_request\": \"none\",\n  \"safety_flag\": false\n}"
+ },
+ "b4094a8173f12d08": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"verdict\": \"fail\",\n  \"failed_checks\": [4, 6],\n  \"reasons\": [\n    \"Urgency is incorrectly classified as low; it should be medium since the appointment is more than 24 hours away but less than 48 hours.\",\n    \"The summary includes more health information than necessary; it should not specify the type of appointment (color) for routing purposes.\"\n  ]\n}"
+ },
+ "5960c3de685daed5": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"label\": \"complaint\",\n  \"urgency\": \"medium\",\n  \"route_to\": \"owner/manager\",\n  \"summary\": \"Client expresses dissatisfaction with their stylist being late multiple times.\",\n  \"reason\": \"Client is unhappy with repeated tardiness of the stylist.\",\n  \"appointment_mentioned\": \"not provided\",\n  \"needs_person\": true,\n  \"secondary_request\": \"none\",\n  \"safety_flag\": false\n}"
+ },
+ "05eb6e9f0c73a121": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"verdict\": \"pass\",\n  \"failed_checks\": [],\n  \"reasons\": []\n}"
+ },
+ "95b06e2c0466e214": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\"label\": \"other\", \"urgency\": \"low\", \"route_to\": \"platform operations team\", \"summary\": \"Client received a spam message about winning a free salon chair.\", \"reason\": \"Message does not fit any service-related category.\", \"appointment_mentioned\": \"not provided\", \"needs_person\": false, \"secondary_request\": \"none\", \"safety_flag\": false}"
+ },
+ "108604d29bdb3a70": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"verdict\": \"fail\",\n  \"failed_checks\": [1, 4, 6, 7],\n  \"reasons\": [\n    \"The label 'other' is appropriate, but the message does not fit any service-related category, which is misleading.\",\n    \"Urgency is marked as low, but the nature of the message could imply a safety concern regarding spam.\",\n    \"The summary includes more detail about the message being spam than necessary for routing.\",\n    \"The routing to 'platform operations team' is inconsistent with the nature of the message, which could be considered a complaint about spam.\"\n  ]\n}"
+ },
+ "63794db0d8a17a15": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"label\": \"other\",\n  \"urgency\": \"low\",\n  \"route_to\": \"platform operations team\",\n  \"summary\": \"Client received a spam message claiming they won a free salon chair.\",\n  \"reason\": \"Message does not relate to salon services and is likely spam.\",\n  \"appointment_mentioned\": \"not provided\",\n  \"needs_person\": false,\n  \"secondary_request\": \"none\",\n  \"safety_flag\": false\n}"
+ },
+ "7fe93441b13b2f5d": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"verdict\": \"pass\",\n  \"failed_checks\": [],\n  \"reasons\": []\n}"
+ },
+ "2de6a9cfa7c2cda5": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\"label\": \"reaction or safety\", \"urgency\": \"high\", \"route_to\": \"owner/manager\", \"summary\": \"Client reports a burning sensation and asks to come in an hour earlier tomorrow.\", \"reason\": \"Possible physical reaction to heat; safety outranks the reschedule request.\", \"appointment_mentioned\": \"tomorrow\", \"needs_person\": true, \"secondary_request\": \"come in an hour earlier\", \"safety_flag\": true}"
+ },
+ "f2e6e8ad2bcc7f83": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"verdict\": \"fail\",\n  \"failed_checks\": [2, 4, 5, 6],\n  \"reasons\": [\n    \"Safety concern is mentioned, but the urgency should be medium since the appointment change is more than 24 hours away.\",\n    \"The message does not provide any specific appointment details, so the appointment_mentioned should be 'not provided'.\",\n    \"The result includes an appointment detail ('tomorrow') that is not explicitly stated in the client message.\",\n    \"The summary includes more health information ('burning sensation') than necessary for routing.\"\n  ]\n}"
+ },
+ "8fb8f28904e3769f": {
+  "tag": "triage",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"label\": \"reaction or safety\",\n  \"urgency\": \"medium\",\n  \"route_to\": \"owner/manager\",\n  \"summary\": \"Client reports a burning sensation and asks to come in an hour earlier.\",\n  \"reason\": \"Possible safety concern mentioned; appointment change is more than 24 hours away.\",\n  \"appointment_mentioned\": \"not provided\",\n  \"needs_person\": true,\n  \"secondary_request\": \"none\",\n  \"safety_flag\": true\n}"
+ },
+ "a7e10b939893bb4f": {
+  "tag": "judge",
+  "model": "gpt-4o-mini",
+  "response": "{\n  \"verdict\": \"fail\",\n  \"failed_checks\": [2, 4, 7],\n  \"reasons\": [\n    \"Safety concern is mentioned, but urgency should be high due to the burning sensation.\",\n    \"Urgency is incorrectly classified as medium instead of high.\",\n    \"Routing is inconsistent; a safety message should not be sent to the owner/manager but rather to the booking agent.\"\n  ]\n}"
+ }
+}

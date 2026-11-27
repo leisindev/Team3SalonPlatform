@@ -1,0 +1,10 @@
+streamlit>=1.50
+openai>=1.40
+pandas>=2.0
+numpy>=1.26
+pillow>=10.0
+# Face detection for the photo feature's privacy step. Version 4 bundles the face model; version 5 doesn't.
+opencv-python-headless>=4.8,<5
+# Optional: only needed on machines that hit the Brotli/httpx "APIConnectionError" in live mode.
+# The app uses it if installed and the standard client otherwise.
+httpx2

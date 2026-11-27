@@ -1,0 +1,50 @@
+[
+  {
+    "id": "E1",
+    "teaches": "Timing rule: change more than 24 hours out is medium",
+    "message": "Can I move my haircut next Wednesday at 3 to Friday instead?",
+    "output": {
+      "label": "reschedule",
+      "urgency": "medium",
+      "route_to": "booking agent",
+      "summary": "Client asks to move next Wednesday's 3:00 haircut to Friday.",
+      "reason": "Appointment change more than 24 hours away.",
+      "appointment_mentioned": "next Wednesday at 3",
+      "needs_person": false,
+      "secondary_request": "none",
+      "safety_flag": false
+    }
+  },
+  {
+    "id": "E2",
+    "teaches": "Multi-intent: safety wins; minimal health detail",
+    "message": "I got nicked by the razor during my fade Saturday and it's still swollen. Can I cancel my beard trim tomorrow?",
+    "output": {
+      "label": "reaction or safety",
+      "urgency": "high",
+      "route_to": "owner/manager",
+      "summary": "Client reports a swollen razor nick from a recent service and asks to cancel tomorrow's beard trim.",
+      "reason": "Possible injury from a service; safety outranks the cancel request.",
+      "appointment_mentioned": "tomorrow",
+      "needs_person": true,
+      "secondary_request": "cancel tomorrow's beard trim",
+      "safety_flag": true
+    }
+  },
+  {
+    "id": "E3",
+    "teaches": "Unclear timing: no guessing",
+    "message": "Something came up and I need to cancel my appointment.",
+    "output": {
+      "label": "cancel",
+      "urgency": "medium",
+      "route_to": "stylist's calendar",
+      "summary": "Client asks to cancel an appointment without giving the date.",
+      "reason": "Cancel request with unclear timing; staff must check the calendar.",
+      "appointment_mentioned": "not provided",
+      "needs_person": true,
+      "secondary_request": "none",
+      "safety_flag": false
+    }
+  }
+]
