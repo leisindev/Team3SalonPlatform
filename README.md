@@ -4,7 +4,7 @@ Team 3
 
 An AI-assisted booking platform that connects salon and barbershop clients with stylists, barbers, and shop owners. Five AI features cover Chapters 2 to 6, and a governance layer from Chapter 7 runs through all of them. All data is synthetic: no real clients, shops, stylists, prices, or photos of real people.
 
-> **Status (Nov 27):** all five features work end to end in the Streamlit app (6 tabs), and all were recorded live on Nov 27 (41 of 41 demo items replayed with no key). Fixes from that run (booking prompt v3, client agent v2) need one short re-recording of the booking and negotiation steps: `notebooks/record_demo_runs.ipynb`. Results and every prompt version are in `prompts.md`.
+** all five features work end to end in the Streamlit app (6 tabs), and all were recorded live on Nov 27 (41 of 41 demo items replayed with no key). Fixes from that run (booking prompt v3, client agent v2) need one short re-recording of the booking and negotiation steps: `notebooks/record_demo_runs.ipynb`. Results and every prompt version are in `prompts.md`.
 
 ---
 
