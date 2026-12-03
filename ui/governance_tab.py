@@ -86,8 +86,9 @@ def render():
        'fire in the demo), monitor (metrics and a rollback condition), respond (the staff queue).</p>')
 
     st.markdown("#### Safeguards")
-    _table(pd.DataFrame(SAFEGUARDS, columns=["Safeguard", "Where", "Status", "What it does", "Watch it fire"]),
-           status_col="Status")
+    # st.table (not st.dataframe) so long cells wrap instead of being cut off in screenshots.
+    sg = pd.DataFrame(SAFEGUARDS, columns=["Safeguard", "Where", "Status", "What it does", "Watch it fire"])
+    st.table(_styled(sg.set_index("Safeguard"), status_col="Status"))
 
     st.markdown("#### Human-review boundary: never automated")
     st.dataframe(pd.DataFrame(BOUNDARY, columns=["Decision", "Who decides", "Why"]), hide_index=True, width="stretch")
@@ -131,10 +132,14 @@ triage prompt back to the previous version in prompts.md and review before re-re
     _table(pd.DataFrame(RISKS, columns=["Risk", "Affected stakeholder", "Harm", "Mitigation", "Status"]), status_col="Status")
 
 
+def _styled(df, status_col):
+    return df.style.map(lambda v: "color:#1e6b34;font-weight:600" if str(v).startswith("Implemented")
+                        else ("color:#8a5300" if str(v).startswith(("Proposed", "Partly")) else ""),
+                        subset=[status_col])
+
+
 def _table(df, status_col):
-    st.dataframe(df.style.map(lambda v: "color:#1e6b34;font-weight:600" if str(v).startswith("Implemented")
-                              else ("color:#8a5300" if str(v).startswith(("Proposed", "Partly")) else ""),
-                              subset=[status_col]), hide_index=True, width="stretch")
+    st.dataframe(_styled(df, status_col), hide_index=True, width="stretch")
 
 
 def _baseline():
