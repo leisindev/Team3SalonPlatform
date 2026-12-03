@@ -36,6 +36,10 @@ SAFEGUARDS = [  # (safeguard, where it acts, status, what it does, where to watc
     ("Owner approval gate", "Negotiation", "Implemented",
      "An overtime slot or a discount above 10% waits for the owner's button; a deal that misses the client's stated needs is never held; 6-message cap.",
      "Negotiation N2: owner approval"),
+    ("Final-answer grounding check", "Booking agent", "Proposed (known gap)",
+     "The agent's final reply is not checked against tool results; in D3 it placed Kai at the wrong shop. "
+     "The hold guardrail still blocked any wrong booking. Planned: reuse the stylist-search grounding check.",
+     "Booking D3: final answer vs step 2"),
 ]
 
 BOUNDARY = [
@@ -54,7 +58,7 @@ BOUNDARY = [
 RISKS = [  # category, stakeholder, harm, mitigation, status
     ("Hallucination and misinformation", "Clients, owners",
      "A missed dye reaction is routed as an ordinary booking; an agent tells a client a slot is held when it isn't.",
-     "Safety bypass, judge check 2, meaning-based safety rule; hold card built from the tool's state, not the model's words.", "Implemented"),
+     "Safety bypass, judge check 2, meaning-based safety rule; hold card built from the tool's state, not the model's words.", "Implemented (partial: the booking agent's final reply is not checked against tool results)"),
     ("Prompt injection and jailbreaking", "Stylists, owners, platform ops",
      "A client message reroutes itself or floods the staff queue; text in a photo gives orders.",
      "Delimiters, instruction priority, tag removal, injection badge, no retry on flagged fails; attacked by T12, T14 to T17 and a photo sign.",
